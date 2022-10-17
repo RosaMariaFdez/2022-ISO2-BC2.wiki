@@ -3,7 +3,7 @@
 Los integrantes del grupo son los siguientes:
 
 * Alejandro Medina Valderas.
-* Carlos Fernández-Aparicio Margotón. 
+* Carlos Fernández-Aparicio. 
 * Juan Caravantes Algaba.
 * Rosa María Fernández-Baíllo Callejas. 
 * Diego Cordero Contreras.
