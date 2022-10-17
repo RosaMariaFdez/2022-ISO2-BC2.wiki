@@ -1,21 +1,43 @@
 # Requisitos Funcionales (Pendientes de revisión):
 
-* Poder crear la ruta estimada que seguiremos hoy según los km que nos veamos capaces de realizar 
+DUEÑOS DE NEGOCIOS: 
 
-* Poder consultar una lista de albergues y sitios para comer, souvenir store y sitios para sellar pasaporte peregrino disponibles en la misma ruta o unos km más allá 
+2. Dar de alta/baja un sitio de interés (empresario) 
 
-* Deberá poder almacenar una ruta con los albergues y los restaurantes solicitados 
+3. Editar un sitio de interés (empresario) 
 
-* También se deberá poder consultar estos sitios sin intención de reservarlos o mientras esté activa la ruta para poder entrar al momento 
+4. Consultar valoraciones de rutas/sitios de interés (empresario) 
 
-* Es por ello que debe haber un modo ruta, en la que, el equipo se encuentre caminando 
+5. Realizar ofertas a peregrinos en la red (empresario) 
 
-* Se desea también un sistema de valoraciones para los sitios de interés 
+  
 
-* Poder ver otras personas con las que vayamos a coincidir en la ruta 
+PEREGRINOS: 
 
-* El usuario te puedes crear una cuenta como tal siendo peregrino a secas, pero si lo puedes acreditar, toda cuenta podrá convertirse en una cuenta de empresa 
+6. Planificar rutas 
 
-* El empresario debe poder eliminar o añadir negocio 
+7. Consultar rutas del peregrino 
 
-* El empresario debe poder consultar sus valoraciones 
+8. Consultar sitios de interés (filtrar por la posición) 
+
+9. Consultar rutas predefinidas 
+
+10. Cuaderno de bitácora de la ruta 
+
+11. Compartir cuaderno de bitácora en la red 
+
+12. Realizar valoraciones/comentarios de rutas/sitios de interés 
+
+13. Consultar descuentos realizados por los negocios 
+
+  
+
+DUEÑOS DE PILMGRIFY: 
+
+14. Consultar número de negocios 
+
+15. Consultar número de peregrinos totales y activos 
+
+16. Consultar peregrinos satisfechos con los servicios (4/5 estrellas) 
+
+17. Promocionar negocios por sus valoraciones 
