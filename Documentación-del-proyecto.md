@@ -1,8 +1,8 @@
 # Requisitos Funcionales (Pendientes de revisión):
 
--Poder crear la ruta estimada que seguiremos hoy según los km que nos veamos capaces de realizar 
+* Poder crear la ruta estimada que seguiremos hoy según los km que nos veamos capaces de realizar 
 
--Poder consultar una lista de albergues y sitios para comer, souvenir store y sitios para sellar pasaporte peregrino disponibles en la misma ruta o unos km más allá 
+* Poder consultar una lista de albergues y sitios para comer, souvenir store y sitios para sellar pasaporte peregrino disponibles en la misma ruta o unos km más allá 
 
 * Deberá poder almacenar una ruta con los albergues y los restaurantes solicitados 
 
