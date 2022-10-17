@@ -12,7 +12,7 @@ Los integrantes del grupo son los siguientes:
 Las tecnologías que usaremos serán las siguientes:
 
 * Eclipse IDE.
-* Leguaje: Java-8.
+* Lenguaje: Java-8.
 * Visual Paradigm versión 17.0.
 * El legendario Maven.
 
