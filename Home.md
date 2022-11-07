@@ -9,6 +9,8 @@ Los integrantes del grupo son los siguientes:
 * Diego Cordero Contreras.
 * Mohamed Essalhi Ahamyan.
 
+[Roles desempeñados por cada integrante](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Documentación-del-proyecto#roles)
+
 Las tecnologías que usaremos serán las siguientes:
 
 * Eclipse IDE.
