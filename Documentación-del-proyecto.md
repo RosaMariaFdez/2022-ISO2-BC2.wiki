@@ -1,4 +1,17 @@
 # Roles
+* Directora: Rosa María Fernández-Baíllo Callejas.
+
+* Secretario: Diego Cordero Contreras.
+
+* Desarolladores: 
+
+   * Juan Caravantes Algaba. (Capacidad de edición y creación de apartados en wiki e issues otorgada por Directora)
+
+   * Alejandro Medina Valderas.
+
+   * Carlos Fernández-Aparicio Margotón.
+
+   * Mohamed Essalhi Ahamyan.
 
 
 # Requisitos Funcionales (Pendientes de revisión):
