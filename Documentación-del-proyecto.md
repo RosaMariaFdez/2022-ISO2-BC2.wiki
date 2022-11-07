@@ -1,4 +1,4 @@
-# Roles
+# ROLES
 * Directora: Rosa María Fernández-Baíllo Callejas.
 
 * Secretario: Diego Cordero Contreras.
@@ -15,6 +15,11 @@
 
 
 # Requisitos Funcionales (Pendientes de revisión):
+
+GENERAL:
+
+1. Log in
+
 
 DUEÑOS DE NEGOCIOS: 
 
@@ -57,3 +62,40 @@ DUEÑOS DE PILMGRIFY:
 16. Consultar peregrinos satisfechos con los servicios (4/5 estrellas) 
 
 17. Promocionar negocios por sus valoraciones 
+
+# CASOS DE USO (CdU)
+
+Se han hecho 8 casos de uso
+
+| CdU | Requisitos | it | Prioridad | Nombre |
+| :---: | :---: | :---: | :---: | :---: |
+| 1 | 1 | it | - | Log in |
+| 2 | 2,3 | it | - | Gestión negocio |
+| 3 | 5 | it | - | Realizar ofertas |
+| 4 | 17 | it | - | Promoción negocios |
+| 5 | 14, 15 | it | - | Información de uso |
+| 6 | 13 | it | - | Consultar descuentos propuestos |
+| 7 | 7, 8, 9, 10, 11 | it | - | Consultar rutas y lugares |
+| 8 | 4, 12, 13, 16 | it | - | Visualización valoraciones y ofertas |
+
+# DIAGRAMAS
+
+* ## Cliente Dueño Negocio
+
+![image](https://user-images.githubusercontent.com/91323384/200409892-77a7b0be-9d2c-42bf-8900-23cae5f5b850.png)
+
+* ## Cliente Dueño Pingrify
+
+![image](https://user-images.githubusercontent.com/91323384/200410014-99b18f7e-d591-4d64-b398-efd423633119.png)
+
+* ## Cliente Peregrino
+
+![image](https://user-images.githubusercontent.com/91323384/200410113-7631451d-b012-4ea2-ba7c-0936586ebc01.png)
+
+
+* ## Server
+
+![image](https://user-images.githubusercontent.com/91323384/200410181-94bb45d5-8b81-4e2e-82b2-5577ff94b8b6.png)
+
+
+
