@@ -70,7 +70,7 @@ Se han hecho 8 casos de uso
 | CdU | Requisitos | it | Prioridad | Nombre |
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | 1 | it | - | Log in |
-| 2 | 2,3 | it | - | Gestión negocio |
+| 2 | 2,3,6 | it | 1 | Gestión negocio |
 | 3 | 5 | it | - | Realizar ofertas |
 | 4 | 17 | it | - | Promoción negocios |
 | 5 | 14, 15 | it | - | Información de uso |
