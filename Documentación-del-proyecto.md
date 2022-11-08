@@ -69,14 +69,14 @@ Se han hecho 8 casos de uso
 
 | CdU | Requisitos | it | Prioridad | Nombre |
 | :---: | :---: | :---: | :---: | :---: |
-| 1 | 1 | it | - | Log in |
-| 2 | 2,3,6 | it | 1 | Gestión negocio |
+| 1 | 1 | it | 3 | Log in |
+| 2 | 2,3,6 | it | 1 | Gestión de datos|
 | 3 | 5 | it | - | Realizar ofertas |
-| 4 | 17 | it | - | Promoción negocios |
+| 4 | 17 | it | 3 | Promoción negocios |
 | 5 | 14, 15 | it | - | Información de uso |
 | 6 | 13 | it | - | Consultar descuentos propuestos |
 | 7 | 7, 8, 9, 10, 11 | it | - | Consultar rutas y lugares |
-| 8 | 4, 12, 13, 16 | it | - | Visualización valoraciones y ofertas |
+| 8 | 4, 12, 13, 16 | it | 3 | Visualización valoraciones y ofertas |
 
 # DIAGRAMAS
 
