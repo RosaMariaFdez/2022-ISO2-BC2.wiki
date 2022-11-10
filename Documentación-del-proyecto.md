@@ -1,4 +1,4 @@
-# ROLES
+# COMPONENTES Y ROLES
 * Directora: Rosa María Fernández-Baíllo Callejas.
 
 * Secretario: Diego Cordero Contreras.
