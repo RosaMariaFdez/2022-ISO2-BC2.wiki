@@ -99,3 +99,7 @@ Se han hecho 8 casos de uso
 
 
 
+# Anotaciones conforme a la forma de trabajo
+
+* Añadir los issues en las reuniones
+* Puede pasar que algunas tareas nos ocupen menos/mas horas que lo planificado, apuntarlo en los issues
