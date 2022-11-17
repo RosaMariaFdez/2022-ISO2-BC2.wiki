@@ -5,7 +5,7 @@ Los integrantes del grupo son los siguientes:
 * Alejandro Medina Valderas.
 * Carlos Fernández-Aparicio Margarita. 
 * Juan Caravantes Algaba.
-* Rosa María Fernández-Baíllo Callejas. 
+* [Rosa María Fernández-Baíllo Callejas](https://www.linkedin.com/in/rosa-mar%C3%ADa-fern%C3%A1ndez-ba%C3%ADllo-callejas-a60489253/). 
 * Diego Cordero Contreras.
 * Mohamed Essalhi Ahamyan.
 
