@@ -67,16 +67,16 @@ DUEÑOS DE PILMGRIFY:
 
 Se han hecho 8 casos de uso
 
-| CdU | Requisitos | it | Prioridad | Nombre |
-| :---: | :---: | :---: | :---: | :---: |
-| 1 | 1 | it6 | 4 | Log in |
-| 2 | 2,3,6 | it1 | 1 | Gestión de datos|
-| 3 | 5 | it4 | 3 | Realizar ofertas |
-| 4 | 17 | it7 | 4 | Promoción negocios |
-| 5 | 14, 15 | it2 | 2 | Información de uso |
-| 6 | 13 | it5 | 3 | Consultar descuentos propuestos |
-| 7 | 7, 8, 9, 10, 11 | it3 | 2 | Consultar rutas y lugares |
-| 8 | 4, 12, 16 | it8 | 4 | Visualización valoraciones |
+| CdU | Requisitos | it | Prioridad | Nombre | Versión |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | 1 | it6 | 4 | Log in | ### |
+| 2 | 2,3,6 | it1 | 1 | Gestión de datos| ### |
+| 3 | 5 | it4 | 3 | Realizar ofertas | ### |
+| 4 | 17 | it7 | 4 | Promoción negocios | ### |
+| 5 | 14, 15 | it2 | 2 | Información de uso | ### |
+| 6 | 13 | it5 | 3 | Consultar descuentos propuestos | ### |
+| 7 | 7, 8, 9, 10, 11 | it3 | 2 | Consultar rutas y lugares | ### |
+| 8 | 4, 12, 16 | it8 | 4 | Visualización valoraciones | ### |
 
 # DIAGRAMAS
 
