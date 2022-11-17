@@ -18,50 +18,50 @@
 
 GENERAL:
 
-1. Log in
+1. Log in mediante autenticación
 
 
 DUEÑOS DE NEGOCIOS: 
 
 2. Dar de alta/baja un sitio de interés (empresario) 
 
-3. Editar un sitio de interés (empresario) 
+3. Editar un sitio de interés sin problema de uso (empresario) 
 
 4. Consultar valoraciones de rutas/sitios de interés (empresario) 
 
-5. Realizar ofertas a peregrinos en la red (empresario) 
+5. Realizar ofertas autenticadas a peregrinos en la red (empresario) 
 
   
 
 PEREGRINOS: 
 
-6. Planificar rutas 
+6. Planificar rutas de forma segura
 
 7. Consultar rutas del peregrino 
 
-8. Consultar sitios de interés (filtrar por la posición) 
+8. Consultar sitios de interés oficiales (filtrar por la posición) 
 
-9. Consultar rutas predefinidas 
+9. Consultar rutas predefinidas oficiales y/o usuarios verificados
 
 10. Cuaderno de bitácora de la ruta 
 
-11. Compartir cuaderno de bitácora en la red 
+11. Compartir cuaderno de bitácora en la red con huella digital
 
 12. Realizar valoraciones/comentarios de rutas/sitios de interés 
 
-13. Consultar descuentos realizados por los negocios 
+13. Consultar descuentos realizados por los negocios acreditados
 
   
 
 DUEÑOS DE PILMGRIFY: 
 
-14. Consultar número de negocios 
+14. Consultar número de negocios oficiales
 
-15. Consultar número de peregrinos totales y activos 
+15. Consultar número de peregrinos totales y activos registrados
 
 16. Consultar peregrinos satisfechos con los servicios (4/5 estrellas) 
 
-17. Promocionar negocios por sus valoraciones 
+17. Promocionar negocios oficiales por valoraciones de usuarios registrados
 
 # CASOS DE USO (CdU)
 
