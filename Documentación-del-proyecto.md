@@ -14,6 +14,12 @@
    * Mohamed Essalhi Ahamyan.
 
 
+Las parejas de trabajo serán los siguientes:
+
+* Rosa María y Juan
+* Carlos y Mohamed
+* Alejandro y Diego
+
 # Requisitos Funcionales (Pendientes de revisión):
 
 GENERAL:
