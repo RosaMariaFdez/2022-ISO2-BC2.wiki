@@ -228,13 +228,16 @@ Queda terminado este punto a las 18:05
 ## 2. Añadir apartado versiones
 Hemos creado también antes de la reunión la especificación de las versiones, es decir, en que versión debería acabar implementado cada caso de uso y por tanto cada requisito funcional. Actualizamos por tanto [esta sección de la wiki](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Control-de-Versiones)
 
-Creamos también los commits correpsondientes ocn los archivos que especifican esta información y los subimos a la iteración 0. Pasamos al siguiente punto del día.
+Creamos también los commits correpsondientes con los archivos que especifican esta información y los subimos a la iteración 0. Pasamos al siguiente punto del día.
 
 Queda terminado este punto a las 18:25
 
-## 3.Crear ramas correspondientes
+## 3. Crear ramas correspondientes
 Hemos creado en github las diferentes ramas necesarias, en este caso, las correspondientes a cada aplicación, y la de [iteración 1](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/it1/Iteraci%C3%B3n%200) y su [testing correspondientes](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/it1-testing). Una vez esté terminada ésta, procederemos con la creación de la rama de la iteración 2,3...
 
 Sin mucho más que hacer en este punto, cerramos y pasamos al siguiente punto del día.
 
-Queda terminado este punto a las 18:30
+Queda terminado este punto a las 18:36
+
+## 4. Cerrar issues pendientes
+Quedaban ciertos issues pendientes de otras reuniones, como por ejemplo realizar los [grupos de trabajo](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Documentaci%C3%B3n-del-proyecto#componentes-y-roles). añadir los enlaces a nuestros linkedin dentro del [apartado de equipo](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Documentaci%C3%B3n-del-proyecto#componentes-y-roles) 
