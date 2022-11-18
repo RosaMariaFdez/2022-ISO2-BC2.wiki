@@ -219,6 +219,8 @@ La estimación de horas qeuda finalmente así:
 
 ![image](https://user-images.githubusercontent.com/92685068/202765767-15f6b3b6-13a2-4f69-aa26-70b3466a0f15.png)
 
+Tardaríamos en teoría por tanto 16 días, acabando el día 12 de Diciembre. Tenemos por tanto bastante margen para la iteración final.
+
 Como este trabajo venía de antes, en la reunión solo hemos tenido que aprobar la nueva planificación y dar por finalizados los issues correspondientes. Pasamos pues al siguiente punto del día
 
 Queda terminado este punto a las 18:05
