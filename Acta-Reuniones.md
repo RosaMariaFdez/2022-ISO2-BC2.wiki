@@ -1,4 +1,4 @@
-# Reunión Nº1 – 17/10/2022
+# Reunión Nº1 – 17/10/2022 18:30
 
 ## Orden del día: 
 
@@ -79,7 +79,7 @@ Reunión realizada de 18:30 a 19:15 del 17 de octubre, con una duración de 45 m
 * Mohamed Essalhi Ahamyan 
 
 
-# Reunión Nº2 – 08/11/2022
+# Reunión Nº2 – 08/11/2022 20:00
 
 
 ## Orden del día:
@@ -184,3 +184,40 @@ Este punto queda concluido a las 21:25.
 Concluimos la reunión habiendo termiando el maepo de casos de requisitos a casos de uso, realizado el diagrama de casos de uso, hecho explícitos los supuestos del pud, repartido roles y horas; y comenzado como tal el PUD. Queda como trabajo pendiente completar/corregir lo que sea modificado en la tutoría del día 9 y terminar el pud en el espacio que tenemos entre reuniones con lo que hayamos cambiado.
 
 Concluímos este punto y, por tanto, la reunión a las 21:34 
+
+
+# Reunión Nº1 – 17/10/2022 17:30
+
+## Orden del día: 
+
+1. Establecer nueva planificación
+
+2. Añadir apartado versiones
+
+3. Crear ramas correspondientes
+
+4. Terminar la reunión y sacar conclusiones constructivas 
+
+## Asistentes: 
+
+* Alejandro Medina Valderas 
+
+* Carlos Fernández-Aparicio Margotón
+
+* Juan Caravantes Algaba  
+
+* Rosa María Fernández-Baíllo Callejas 
+
+* Diego Cordero Contreras 
+
+* Mohamed Essalhi Ahamyan 
+
+## 1.Establecer planificación
+Habiendo tenido reuniones y comparando con otros trabajos, hemos decidido rehacer toda la planificación de cero. Actualizamos por tanto la documentación en la wiki y realizamos los commits [correspondientes](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/main/Iteraci%C3%B3n%200).
+
+Como este trabajo venía de antes, en la reunión solo hemos tenido que aprobar la nueva planificación. Pasamos pues al siguiente punto del día
+
+Queda terminado este punto a las 18:05
+
+## 2. Añadir apartado versiones
+Hemos creado también antes de la reunión la especificación de las versiones, es decir, en que versión debería acabar implementado cada caso de uso y por tanto cada requisito funcional. Actualizamos por tanto [esta sección de la wiki](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Control-de-Versiones)
