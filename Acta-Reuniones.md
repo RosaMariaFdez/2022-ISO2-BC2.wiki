@@ -213,7 +213,7 @@ Concluímos este punto y, por tanto, la reunión a las 21:34
 * Mohamed Essalhi Ahamyan 
 
 ## 1.Establecer planificación
-Habiendo tenido reuniones y comparando con otros trabajos, hemos decidido rehacer toda la planificación de cero. Actualizamos por tanto la documentación en la wiki y realizamos los commits [correspondientes](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/main/Iteraci%C3%B3n%200).
+Habiendo tenido reuniones y comparando con otros trabajos, hemos decidido rehacer toda la planificación de cero. Actualizamos por tanto la documentación en la wiki y realizamos los commits [correspondientes](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/main/Iteraci%C3%B3n%200). También añadimos los costes que, por un error, no estaba añadido en el último archivo. Para ello realizamos otro commit, esta vez asignado a Carlos.
 
 Como este trabajo venía de antes, en la reunión solo hemos tenido que aprobar la nueva planificación. Pasamos pues al siguiente punto del día
 
