@@ -102,7 +102,7 @@ Reunión realizada de 18:30 a 19:15 del 17 de octubre, con una duración de 45 m
 * Diego Cordero Contreras
 * Mohamed Essalhi Ahamyan
 
-## 1.Revisar el diagrama de casos de usos realizado
+## 1. Revisar el diagrama de casos de usos realizado
 
 Primero hemos de revisar el diagrama de usos que hemos ido realizando antes de la reunión. Como tal primero comprobamos los casos de uso en la tabla mapeado a requisitos. Establecemos cual será el caso de uso que asentará la arquitectura base del proyecto, que en este caso hemos decidido que sea el caso de uso 2, que es el que implmenta que se den de alta negocios, rutas y sitiosd e interés. Sin este caso de uso implementado no tendría sentido por ejemplo valorar, consultar opiniones o incluso reservar en ningún sitio. En definitiva, con el caso de uso 2 vemos implementada la "BBDD" sobre la que el resto de casos de uso van a trabajar.
 
@@ -112,7 +112,7 @@ Por último con los casos de uso, en orden de prioridad, hemos ido asignando a c
 
 Finalizamos este punto a las 20:47
 
-## 2.Crear supuestos del pud
+## 2. Crear supuestos del pud
 
 Comenzamos con la implmetnación del proyecto unificado de desarrollo, para ello, primero exponemos nuestros supuestos:
 
@@ -179,7 +179,7 @@ No obstante, el día posterior al que realizamos esta reunión una tutoría, esp
 
 Este punto queda concluido a las 21:25.
 
-## 3.Sacar conclusiones y terminar reunión
+## 3. Sacar conclusiones y terminar reunión
 
 Concluimos la reunión habiendo termiando el maepo de casos de requisitos a casos de uso, realizado el diagrama de casos de uso, hecho explícitos los supuestos del pud, repartido roles y horas; y comenzado como tal el PUD. Queda como trabajo pendiente completar/corregir lo que sea modificado en la tutoría del día 9 y terminar el pud en el espacio que tenemos entre reuniones con lo que hayamos cambiado.
 
@@ -227,7 +227,7 @@ Reunión realizada de 20:00 a 21:35 del 18 de Noviembre, con una duración de 1 
 
 * Mohamed Essalhi Ahamyan 
 
-## 1.Establecer planificación
+## 1. Establecer planificación
 Habiendo tenido reuniones y comparando con otros trabajos, hemos decidido rehacer toda la planificación de cero. Actualizamos por tanto la documentación en la wiki y realizamos los commits [correspondientes](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/main/Iteraci%C3%B3n%200). También añadimos los costes que, por un error, no estaba añadido en el último archivo. Para ello realizamos otro commit, esta vez asignado a Carlos.
 
 La estimación de horas qeuda finalmente así:
