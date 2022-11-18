@@ -215,9 +215,24 @@ Concluímos este punto y, por tanto, la reunión a las 21:34
 ## 1.Establecer planificación
 Habiendo tenido reuniones y comparando con otros trabajos, hemos decidido rehacer toda la planificación de cero. Actualizamos por tanto la documentación en la wiki y realizamos los commits [correspondientes](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/main/Iteraci%C3%B3n%200). También añadimos los costes que, por un error, no estaba añadido en el último archivo. Para ello realizamos otro commit, esta vez asignado a Carlos.
 
-Como este trabajo venía de antes, en la reunión solo hemos tenido que aprobar la nueva planificación. Pasamos pues al siguiente punto del día
+La estimación de horas qeuda finalmente así:
+
+![image](https://user-images.githubusercontent.com/92685068/202765767-15f6b3b6-13a2-4f69-aa26-70b3466a0f15.png)
+
+Como este trabajo venía de antes, en la reunión solo hemos tenido que aprobar la nueva planificación y dar por finalizados los issues correspondientes. Pasamos pues al siguiente punto del día
 
 Queda terminado este punto a las 18:05
 
 ## 2. Añadir apartado versiones
 Hemos creado también antes de la reunión la especificación de las versiones, es decir, en que versión debería acabar implementado cada caso de uso y por tanto cada requisito funcional. Actualizamos por tanto [esta sección de la wiki](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Control-de-Versiones)
+
+Creamos también los commits correpsondientes ocn los archivos que especifican esta información y los subimos a la iteración 0. Pasamos al siguiente punto del día.
+
+Queda terminado este punto a las 18:25
+
+##3.Crear ramas correspondientes
+Hemos creado en githbu las diferentes ramas necesarias, en este caso, las correspondientes a cada aplicación, y la de iteración 1 y su testiing correspondientes. Una vez esté terminada ésta, procederemos con la creación de la rama de la iteración 2,3...
+
+Sin mucho más que hacer en este punto, cerramos y pasamos al siguiente punto del día.
+
+Queda terminado este punto a las 18:30
