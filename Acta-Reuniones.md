@@ -185,6 +185,21 @@ Concluimos la reunión habiendo termiando el maepo de casos de requisitos a caso
 
 Concluímos este punto y, por tanto, la reunión a las 21:34 
 
+## Conformidad con la reunión 
+
+Reunión realizada de 20:00 a 21:35 del 18 de Noviembre, con una duración de 1 hora y 35 minutos, declaran estar conformes: 
+
+* Alejandro Medina Valderas 
+
+* Carlos Fernández-Aparicio Margotón 
+
+* Juan Caravantes Algaba  
+
+* Rosa María Fernández-Baíllo Callejas 
+
+* Diego Cordero Contreras 
+
+* Mohamed Essalhi Ahamyan 
 
 # Reunión Nº3 – 17/10/2022 17:30
 
@@ -240,4 +255,42 @@ Sin mucho más que hacer en este punto, cerramos y pasamos al siguiente punto de
 Queda terminado este punto a las 18:36
 
 ## 4. Cerrar issues pendientes
-Quedaban ciertos issues pendientes de otras reuniones, como por ejemplo realizar los [grupos de trabajo](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Documentaci%C3%B3n-del-proyecto#componentes-y-roles). añadir los enlaces a nuestros linkedin dentro del [apartado de equipo](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Documentaci%C3%B3n-del-proyecto#componentes-y-roles) 
+Quedaban ciertos issues pendientes de otras reuniones, como por ejemplo realizar los [grupos de trabajo](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Documentaci%C3%B3n-del-proyecto#componentes-y-roles), añadir los enlaces a nuestros linkedin dentro del [apartado de equipo](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Documentaci%C3%B3n-del-proyecto#componentes-y-roles) y otros más consultables [aquí](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues?q=is%3Aissue+is%3Aclosed)
+
+Queda finalizado este punto a las 18:42
+
+## 5.  Realización investigación creación de pull request con entornos tipo Gitkraken o git desktop
+
+Para la facilitación de siguientes commits en las respectivas iteraciones de cada grupo de trabajo, hemos realizado una investigación sencilla de como realizar pull request, asignando como revisores a la presidenta o al secretario como revisores, de forma sencilla
+
+Establecemos por defecto la realización de estos pull a partir de ahora desde las plataformas gitkraken o github desktop a partir de ahora.
+
+Queda finalizado este punto a las 18:48
+
+## 6. Conclusiones y finalización de reunión
+
+En esta reunión hemos establecido definitivamente los tiempos y los costes estimados, de modo que ya podemos empezar a trabajr definitvamente en las iteraciones principales. A partir de ahora, las reuniones probablemente se harán conforme a las iteraciones y que hay que subir; pero las bases y la iteración 0 queda definitvamente concluido
+
+Hemos, además, retocadoa aspectos a corregir de la wiki y realizado investigaciones acerca de github en otras plataformas, que nos harán más sencillo el tener que crear pull request desde otras ramas
+
+En definitiva, podemos concluir que ha sido probablemente nuestra reunión más productiva hasta la fecha, donde lo más importante que hemos hecho ha sido finalizar la iteración 0
+
+Queda concluido este punto a las 18:50
+
+## Conformidad con la reunión 
+
+Reunión realizada de 17:30 a 19:00 del 18 de Noviembre, con una duración de 1 hora y media, declaran estar conformes: 
+
+* Alejandro Medina Valderas 
+
+* Carlos Fernández-Aparicio Margotón 
+
+* Juan Caravantes Algaba  
+
+* Rosa María Fernández-Baíllo Callejas 
+
+* Diego Cordero Contreras 
+
+* Mohamed Essalhi Ahamyan 
+
+
