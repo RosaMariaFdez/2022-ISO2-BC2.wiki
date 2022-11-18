@@ -232,8 +232,8 @@ Creamos también los commits correpsondientes ocn los archivos que especifican e
 
 Queda terminado este punto a las 18:25
 
-##3.Crear ramas correspondientes
-Hemos creado en githbu las diferentes ramas necesarias, en este caso, las correspondientes a cada aplicación, y la de iteración 1 y su testiing correspondientes. Una vez esté terminada ésta, procederemos con la creación de la rama de la iteración 2,3...
+## 3.Crear ramas correspondientes
+Hemos creado en github las diferentes ramas necesarias, en este caso, las correspondientes a cada aplicación, y la de [iteración 1](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/it1/Iteraci%C3%B3n%200) y su [testing correspondientes](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/it1-testing). Una vez esté terminada ésta, procederemos con la creación de la rama de la iteración 2,3...
 
 Sin mucho más que hacer en este punto, cerramos y pasamos al siguiente punto del día.
 
