@@ -201,7 +201,7 @@ Reunión realizada de 20:00 a 21:35 del 18 de Noviembre, con una duración de 1 
 
 * Mohamed Essalhi Ahamyan 
 
-# Reunión Nº3 – 17/10/2022 17:30
+# Reunión Nº3 – 18/10/2022 17:30
 
 ## Orden del día: 
 
