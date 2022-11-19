@@ -7,7 +7,7 @@ Los integrantes del grupo son los siguientes:
 * [Juan Caravantes Algaba](https://www.linkedin.com/in/juan-caravantes-algaba-a525b8252)
 * [Rosa María Fernández-Baíllo Callejas](https://www.linkedin.com/in/rosa-mar%C3%ADa-fern%C3%A1ndez-ba%C3%ADllo-callejas-a60489253/). 
 * [Diego Cordero Contreras](https://www.linkedin.com/in/diego-cordero-contreras-97b96a256/).
-* Mohamed Essalhi Ahamyan.
+* [Mohamed Essalhi Ahamyan](https://www.linkedin.com/in/mohamed-essalhi-88270a254/).
 
 [Roles desempeñados por cada integrante](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Documentación-del-proyecto#roles)
 
