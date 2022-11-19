@@ -1,4 +1,4 @@
-## Bienvenido a la página principal de la wiki de nuestro grupo, el BC.02! 
+## ¡Bienvenido a la página principal de la wiki de nuestro grupo, el BC.02! 
 
 Los integrantes del grupo son los siguientes:
 
