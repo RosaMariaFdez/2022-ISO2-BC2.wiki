@@ -26,7 +26,9 @@
 
 ## Punto 1” Crear un orden establecido para las reuniones”
 
-Hemos creado un hábito para hacer las reuniones de forma híbrida (Presencial/online) los lunes a las 18:30. De forma excepcional, si fuere necesario cambiar la hora o el día de la reunión, añadiremos en el apartado de conformidad en la reunión en qué fecha y hora se ha realizado. De esta manera, queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/33) este punto y podemos pasar con el siguiente el lunes 17 de octubre a las 18:49 horas 
+Hemos creado un hábito para hacer las reuniones de forma híbrida (Presencial/online) los lunes a las 18:30. De forma excepcional, si fuere necesario cambiar la hora o el día de la reunión, añadiremos en el apartado de conformidad en la reunión en qué fecha y hora se ha realizado.
+
+De esta manera, queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/33) este punto y podemos pasar con el siguiente el lunes 17 de octubre a las 18:49 horas 
 
 ## Punto 2 “Establecer requisitos Pilgrimfy”
 
