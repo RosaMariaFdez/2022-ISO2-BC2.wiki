@@ -32,69 +32,58 @@ Los pasos para abordar un problema con PUD son:
 7. Estimar el coste, duración y fecha final del proyecto.
 8. Ejecutar la ejecución del proyecto.
 
-# Requisitos Funcionales (Pendientes de revisión):
+# Requisitos Funcionales:
 
 GENERAL:
+   * RF1. Log in
 
-1. Log in mediante autenticación
+DUEÑOS DE NEGOCIOS:
+   * RF2. Gestionar negocio
+   * RF3. Realizar ofertas
 
+PEREGRINOS:
+   * RF4. Gestionar rutas y sitios de interés
+   * RF5. Valorar rutas y sitios de interés
+   * RF6. Consultar descuentos
 
-DUEÑOS DE NEGOCIOS: 
-
-2. Dar de alta/baja un sitio de interés (empresario) 
-
-3. Editar un sitio de interés sin problema de uso (empresario) 
-
-4. Consultar valoraciones de rutas/sitios de interés (empresario) 
-
-5. Realizar ofertas autenticadas a peregrinos en la red (empresario) 
-
-  
-
-PEREGRINOS: 
-
-6. Planificar rutas de forma segura
-
-7. Consultar rutas del peregrino 
-
-8. Consultar sitios de interés oficiales (filtrar por la posición) 
-
-9. Consultar rutas predefinidas oficiales y/o usuarios verificados
-
-10. Cuaderno de bitácora de la ruta 
-
-11. Compartir cuaderno de bitácora en la red con huella digital
-
-12. Realizar valoraciones/comentarios de rutas/sitios de interés 
-
-13. Consultar descuentos realizados por los negocios acreditados
-
-  
-
-DUEÑOS DE PILMGRIFY: 
-
-14. Consultar número de negocios oficiales
-
-15. Consultar número de peregrinos totales y activos registrados
-
-16. Consultar peregrinos satisfechos con los servicios (4/5 estrellas) 
-
-17. Promocionar negocios oficiales por valoraciones de usuarios registrados
+DUEÑOS DE PILGRIMFY:
+   * RF7. Consultar estadísticas
+   * RF8. Promocionar negocios 
 
 # CASOS DE USO (CdU)
 
-Se han hecho 8 casos de uso
+Debido a la implementación de un programa cliente servidor, realizaremos 3 aplicaciones, una por cada uno de los clientes y además una aplicación para el
+servidor al que se conectaran los mismos.
+Hemos mapeado los requisitos a los siguientes casos de uso. Cada uno tiene una prioridad. La prioridad se ha establecido principalmente por la necesidad de tener funcionalidades para poder implementar otras que dependan de ellos.
+Aunque también dependen del grado de importancia que establezcamos que tenga ese caso de uso con respecto al uso y funcionamiento principal de la aplicación.
+
+# PRIORIDAD
+
+RF.2. Gestionar negocio. Es el más prioritario ya que necesitamos de sitios de interés, entre los cuales están los negocios que subirán a la aplicación los dueños y a partir de la cual quedará definida la línea base de la arquitectura. No depende de ningún requisito.
+
+RF4. Gestionar rutas y sitios de interés. Los peregrinos podrán planificar rutas, consultar las rutas y los sitios de interés oficiales, ofreciéndoles un servicio para filtrado por localización. También podrán crear un cuaderno de bitácora y compartirlo. Depende de RF2.
+
+RF3. Realizar ofertas. Los dueños de los negocios podrán realizar ofertas a los peregrinos. Depende de: RF2
+
+RF5. Valorar rutas y sitios de interés. Los peregrinos podrán realizar valoraciones y comentarios sobre las rutas y los sitios de interés. Depende de: RF2 y RF4.
+
+RF1. Log in. Común a todos los clientes. No depende de ningún requisito.
+RF6. Consultar descuentos. Los peregrinos podrán consultar los descuentos que les ofrecen los dueños de negocios. Depende de RF3.
+
+RF7. Consultar estadísticas. Los dueños de Pilgrimfy podrán consultar las estadísticas de la aplicación, como puede ser el número de negocios oficiales, el número de usuarios registrados y activos en la aplicación, valoraciones sobre el servicio. Depende de RF2 y RF5.
+
+RF8. Promocionar negocios. Los dueños de Pilgrimfy podrán realizar promociones a los negocios que consideren, ya sea por buenas valoraciones, más visitados…Depende de: RF7. 
 
 | CdU | Requisitos | it | Prioridad | Nombre | [Versión](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Control-de-Versiones) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | 1 | it6 | 4 | Log in | 1.1 |
-| 2 | 2,3,6 | it1 | 1 | Gestión de datos| 1.1 |
-| 3 | 5 | it4 | 3 | Realizar ofertas | 1.1 |
-| 4 | 17 | it7 | 4 | Promoción negocios | 1.1 |
-| 5 | 14, 15 | it2 | 2 | Información de uso | 1.1 |
-| 6 | 13 | it5 | 3 | Consultar descuentos propuestos | 1.1 |
-| 7 | 7, 8, 9, 10, 11 | it3 | 3 | Consultar rutas y lugares | 1.1 |
-| 8 | 4, 12, 16 | it8 | 4 | Visualización valoraciones | 1.1 |
+| 1 | RF.1 | It6 | 4 | Log in | |
+| 2 | RF.2 | It1 | 1 | Gestión de datos| |
+| 3 | RF.3 | It4 | 3 | Realizar ofertas | |
+| 4 | RF.4 | It7 | 2 | Gestionar rutas y sitios de interés | |
+| 5 | RF.5 | It2 | 3 | Valorar rutas y sitios de interés | |
+| 6 | RF.6 | It5 | 4 | Consultar descuentos | |
+| 7 | RF.7 | It3 | 3 | Consultar estadísticas | |
+| 8 | RF.8 | It8 | 4 | Promocionar negocios | |
 
 # DIAGRAMAS
 
@@ -115,7 +104,10 @@ Se han hecho 8 casos de uso
 
 ![image](https://user-images.githubusercontent.com/91323384/200410181-94bb45d5-8b81-4e2e-82b2-5577ff94b8b6.png)
 
+# Estimación de tiempo
+Hemos realizado la siguiente estimación de tiempo. Se mostrarán varias tablas, una por cada aplicación y una para el servidor. Además, tendremos una tabla con el tiempo total agrupado por cada caso de uso, que será la que utilicemos para crear nuestra división de trabajo y el calendario.
 
+([En la página de estimación de tiempo en Excel](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/main/Iteraci%C3%B3n%200/Estimaciones%20y%20calendario%20v.1.2.3.xlsx))
 
 # Anotaciones conforme a la forma de trabajo
 
