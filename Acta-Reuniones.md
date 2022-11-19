@@ -26,7 +26,7 @@
 
 ## Punto 1” Crear un orden establecido para las reuniones”
 
-Hemos creado un hábito para hacer las reuniones de forma híbrida (Presencial/online) los lunes a las 18:30. De forma excepcional, si fuere necesario cambiar la hora o el día de la reunión, añadiremos en el apartado de conformidad en la reunión en qué fecha y hora se ha realizado. De esta manera, queda concluido este punto y podemos pasar con el siguiente el lunes 17 de octubre a las 18:49 horas 
+Hemos creado un hábito para hacer las reuniones de forma híbrida (Presencial/online) los lunes a las 18:30. De forma excepcional, si fuere necesario cambiar la hora o el día de la reunión, añadiremos en el apartado de conformidad en la reunión en qué fecha y hora se ha realizado. De esta manera, queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/33) este punto y podemos pasar con el siguiente el lunes 17 de octubre a las 18:49 horas 
 
 ## Punto 2 “Establecer requisitos Pilgrimfy”
 
@@ -34,7 +34,7 @@ Antes de la reunión, quedamos cada uno del equipo conformes, con leernos por nu
 
 Los puntos a aclarar dentro de los requisitos han sido sobre todo con respecto al tema de si debiere haber uno o dos tipos de usuario dentro de la aplicación debido a que existe la manera de crear puntos de interés. Finalmente, lo resolvimos diciendo que simplemente habrá un usuario que pueda ser los dos tipos de usuario, siempre y cuando pueda acreditar que tiene o maneja ese punto de interés (Así añadiendo los números de cuenta, de facturación o lo que fuese necesario según el BOE del momento). 
 
-Adjuntamos a continuación los requisitos acumulados. Esta lista no es evidentemente definitiva y está sujeta a cambios propuestos por el profesor: 
+[Adjuntamos a continuación](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/32) los requisitos acumulados. Esta lista no es evidentemente definitiva y está sujeta a cambios propuestos por el profesor: 
 
 [Requisitos Funcionales - Documentación Proyecto](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Documentación-del-proyecto#requisitos-funcionales-pendientes-de-revisión). Queda concluido este punto a las 18:55 horas del 17 de octubre. 
 
@@ -52,7 +52,7 @@ Con esto queda el apartado del wiki solucionado. Ahora solo queda terminar con e
 
 Aclaramos que los commit de los documentos correspondientes a las reuniones (como éste) los subirá generalmente y salvo excepción, el secretario; y para este mismo motivo, era importante decidir quién sería el secretario. Por votación democrática queda definido como secretario Diego Cordero Contreras. 
 
-Damos con esto concluido el punto de la reunión a las 19:07:38 horas del 17 de octubre del 2022
+Damos con esto [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/34) el punto de la reunión a las 19:07:38 horas del 17 de octubre del 2022
 
 ## Punto 4 ”Terminar la reunión y sacar conclusiones constructivas” 
 
@@ -110,7 +110,7 @@ Una vez establecido que caso de uso va a ser el que establezca la línea base de
 
 Por último con los casos de uso, en orden de prioridad, hemos ido asignando a cada caso de uso una iteración.
 
-Finalizamos este punto a las 20:47
+[Finalizamos](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/35) este punto a las 20:47
 
 ## 2. Crear supuestos del pud
 
@@ -183,7 +183,7 @@ Este punto queda concluido a las 21:25.
 
 Concluimos la reunión habiendo termiando el maepo de casos de requisitos a casos de uso, realizado el diagrama de casos de uso, hecho explícitos los supuestos del pud, repartido roles y horas; y comenzado como tal el PUD. Queda como trabajo pendiente completar/corregir lo que sea modificado en la tutoría del día 9 y terminar el pud en el espacio que tenemos entre reuniones con lo que hayamos cambiado.
 
-Concluímos este punto y, por tanto, la reunión a las 21:34 
+[Concluímos](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/36) este punto y, por tanto, la reunión a las 21:34 
 
 ## Conformidad con la reunión 
 
@@ -238,21 +238,21 @@ Tardaríamos en teoría por tanto 16 días, acabando el día 12 de Diciembre. Te
 
 Como este trabajo venía de antes, en la reunión solo hemos tenido que aprobar la nueva planificación y dar por finalizados los issues correspondientes. Pasamos pues al siguiente punto del día
 
-Queda terminado este punto a las 18:05
+Queda [terminado](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/5) este punto a las 18:05
 
 ## 2. Añadir apartado versiones
 Hemos creado también antes de la reunión la especificación de las versiones, es decir, en que versión debería acabar implementado cada caso de uso y por tanto cada requisito funcional. Actualizamos por tanto [esta sección de la wiki](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Control-de-Versiones)
 
 Creamos también los commits correpsondientes con los archivos que especifican esta información y los subimos a la iteración 0. Pasamos al siguiente punto del día.
 
-Queda terminado este punto a las 18:25
+Queda [terminado](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/16) este punto a las 18:25
 
 ## 3. Crear ramas correspondientes
 Hemos creado en github las diferentes ramas necesarias, en este caso, las correspondientes a cada aplicación, y la de [iteración 1](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/it1/Iteraci%C3%B3n%200) y su [testing correspondientes](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/it1-testing). Una vez esté terminada ésta, procederemos con la creación de la rama de la iteración 2,3...
 
 Sin mucho más que hacer en este punto, cerramos y pasamos al siguiente punto del día.
 
-Queda terminado este punto a las 18:36
+Queda [terminado](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/47) este punto a las 18:36
 
 ## 4. Cerrar issues pendientes
 Quedaban ciertos issues pendientes de otras reuniones, como por ejemplo realizar los [grupos de trabajo](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Documentaci%C3%B3n-del-proyecto#componentes-y-roles), añadir los enlaces a nuestros linkedin dentro del [apartado de equipo](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Documentaci%C3%B3n-del-proyecto#componentes-y-roles) y otros más consultables [aquí](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues?q=is%3Aissue+is%3Aclosed)
@@ -328,7 +328,7 @@ A la hora de la gestión de calidad, pensamos que para nuestra aplicación las c
 
 * Seguridad, al tratarse nuestro software de una red social, consideramos muy importante la privacidad de los datos de cada usuario, pues es una aplicación donde probablemente se vaya a tratar con datos bancarios y personales.
 
-Damos por finalizado este punto en la reunión, a las 10:35
+Damos por [finalizado](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/29) este punto en la reunión, a las 10:35
 
 ## 2. Establecer release plan
 
@@ -342,7 +342,7 @@ podrán seguir dando feedback sobre errores.
 * Versión Final: Publicada al acabar la fase de transición donde todos los
 errores tomados hasta el momento serán arreglados. Lanzada el día x/x
 
-Con esto terminaríamos el punto, que queda concluído a las 10:40
+Con esto [terminaríamos](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/13) el punto, que queda concluído a las 10:40
 
 ## 3. Establecer costes y calendario
 Hemos tenido que añadir en el excel de la planificación los costes por iteración y completado el calendario. Esto es debido a que en la reunión anterior se nos olvidó poner este punto en el orden del día, y por tanto añadirlo en el excel. Al resubir el excel también hemos corregido el nombre anterior que tenía y no coincidía con lo establecido en el versionado, esto se ha corregido con un patch y ahora se llama Planificación_1.2.2.xlsx. 
@@ -351,7 +351,7 @@ Finalmente, en el calendario establecemos que la iteraciíón inicial finalizó 
 
 En esta iteración final nos centraremos en corregir fallos de la MVP y la beta, hasta el release final.
 
-Queda finalizado el punto a las 11:16
+Queda [finalizado](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/20) el punto a las 11:16
 
 ## 4. Esclarecer mejoras del nuevo plan con respecto al anterior
 
