@@ -34,7 +34,7 @@ V.1.2.0  -> Realización del RF.4
 
 V.1.3.0  -> Realización del RF.3, RF.5 y RF.7
 
-### Versionado de los archivos 
+## Versionado de los archivos 
 Además de las aplicaciones, los archivos y documentación que generemos llevará un versionado:
 
 ### Archivos de Visual Paradigm:
