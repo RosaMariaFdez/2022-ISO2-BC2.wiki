@@ -302,7 +302,7 @@ Reunión realizada de 17:30 a 19:00 del 18 de Noviembre, con una duración de 1 
 3. Establecer costes por iteración y terminar calendario
 4. Esclarecer mejoras del nuevo plan con respecto al anterior
 5. Crear issues anteriores reuniones 
-5. Termino de reunión y conclusiones
+6. Termino de reunión y conclusiones
 
 ## Asistentes: 
 
@@ -343,5 +343,16 @@ podrán seguir dando feedback sobre errores.
 errores tomados hasta el momento serán arreglados. Lanzada el día x/x
 
 Con esto terminaríamos el punto, que queda concluído a las 10:40
+
+## 3. Establecer costes y calendario
+Hemos tenido que añadir en el excel de la planificación los costes por iteración y completado el calendario. Esto es debido a que en la reunión anterior se nos olvidó poner este punto en el orden del día, y por tanto añadirlo en el excel. Al resubir el excel también hemos corregido el nombre anterior que tenía y no coincidía con lo establecido en el versionado, esto se ha corregido con un patch y ahora se llama Planificación_1.2.2.xlsx. 
+
+Finalmente, en el calendario establecemos que la iteraciíón inicial finalizó ayer con la reunión, día 18 de Noviembre, y el resto de iteraciones antes de la final, terminarían el día 12 de Diciembre. La iteración final comenzará el 13 de Diciembre.
+
+En esta iteración final nos centraremos en corregir fallos de la MVP y la beta, hasta el release final.
+
+Queda finalizado el punto a las 11:16
+
+## 4. Esclarecer mejoras del nuevo plan con respecto al anterior
 
 
