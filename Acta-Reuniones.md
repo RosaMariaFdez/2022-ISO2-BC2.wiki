@@ -359,6 +359,12 @@ Otro punto que se nos olvidó poner o comentar por lo menos en la reunión anter
 
 En la planificación anterior no contemplábamos la estimación de tiempo por aplicaciones, directamente trabajábamos por grupos funcionales, mientras que en la nueva planificación consideramos primero el tiempo por aplicación y después lo agrupamos por grupos funcionales. Esto nos permite en todo momento saber que requisitos se ha implmentado para cada aplicación y saber que porcentaje llevamos de cada una.
 
-También hemos modificado los grupos de trabajo. Antes estaba establecido que no hubiera parejas fijas, es decir, cada miembro del equipo trabaja una vez por rol, salvo en implemtnación, donde trabajaban dos personas a la vez que nunca eran las mismas. En esta nueva planificación hemos hecho que haya tres parejas de trabajo fijas, cada una se encarga en la misma iteración, de al menos un rol. En algunos casos ( ya que solo hay tres parejas y son cinco fases por iteración y cuatro roles) la misma pareja puede encargarse en la misma iteración de dos fases o incluso de tener dos roles distintos.
+También hemos modificado los grupos de trabajo. Antes estaba establecido que no hubiera parejas fijas, es decir, cada miembro del equipo trabaja una vez por rol, salvo en implentación, donde trabajaban dos personas a la vez que nunca eran las mismas. En esta nueva planificación hemos hecho que haya tres parejas de trabajo fijas, cada una se encarga en la misma iteración, de al menos un rol. En algunos casos ( ya que solo hay tres parejas y son cinco fases por iteración y cuatro roles) la misma pareja puede encargarse en la misma iteración de dos fases o incluso de tener dos roles distintos.
 
 En la nueva planificación además, tenemos unas horas asignadas, y por tanto, un calendario más realista, ya que este finalzia antes de la fecha de entrega, tiene margen de error por si hubiere que realizar alguna modificación importante. 
+
+También hemos modificado [los requisitos](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/main/Iteraci%C3%B3n%200)
+
+Queda terminado este punto a las 11:47.
+
+
