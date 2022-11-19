@@ -37,7 +37,7 @@ V.1.3.0  -> Realización del RF.3, RF.5 y RF.7
 ## Versionado de los archivos 
 Además de las aplicaciones, los archivos y documentación que generemos llevará un versionado:
 
-### Archivos de Visual Paradigm:
+### Archivos de Visual Paradigm
 
 Cada archivo tendrá un nombre con el formato de la versión de la aplicación que esté implementando: <NombreAplicacion>_X.Y.Z.vpp
 
@@ -45,7 +45,7 @@ Los valores X.Y.Z corresponderán con la versión documentada de las funcionalid
 
 El diagrama de casos de Uso tendrá el formato: Artefactos_X.Y.Z.vpp
 
-### Archivo Excel:
+### Archivo Excel
 
 Cada archivo Excel tendrá un nombre con el formato: <Planificación>_X.Y.Z.xlsx
 
@@ -53,7 +53,7 @@ V.1.1.0  -> Realización de la estimación del tiempo
 
 V.1.2.0  -> Realización de la división del trabajo y del calendario de trabajo 
 
-### Documentación:
+### Documentación
 
 Cada archivo de la documentación con respecto a la aplicación tendrá un nombre con el formato: Documentación <NombreAplicacion>_X.Y.Z.xlsx 
 
