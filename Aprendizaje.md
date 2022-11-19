@@ -6,7 +6,7 @@ Este apartado lo vamos a dedicar a hacer una recopilación de las cosas que hemo
 
 Hemos pasado de:
 
-### Requisitos Funcionales (Pendientes de revisión):
+### Requisitos Funcionales:
 
 GENERAL:
 
@@ -50,7 +50,7 @@ DUEÑOS DE PILMGRIFY:
 
 17. Promocionar negocios oficiales por valoraciones de usuarios registrados
 
-A los siguientes requisitos funcionales
+**A los siguientes requisitos funcionales:**
 
 GENERAL:
 
