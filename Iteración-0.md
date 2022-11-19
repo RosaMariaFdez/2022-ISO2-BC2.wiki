@@ -20,6 +20,18 @@ Las parejas de trabajo serán los siguientes:
 * Carlos y Mohamed
 * Alejandro y Diego
 
+# Metodología de trabajo (PUD)
+Los pasos para abordar un problema con PUD son:
+
+1. Identificar los Requisitos Funcionales que el sistema debe satisfacer.
+2. Mapear los Requisitos Funcionales a Casos de Uso (CdU).
+3. Priorizar los CdU teniendo en cuenta los criterios establecidos, en nuestro caso, por dependencias entre ellos.
+4. Mapear los CdU a iteraciones.
+5. Estimar los esfuerzos para cada una de las disciplinas para cada uno de los CdU identificados.
+6. Planificar las secuencias de las iteraciones.
+7. Estimar el coste, duración y fecha final del proyecto.
+8. Ejecutar la ejecución del proyecto.
+
 # Requisitos Funcionales (Pendientes de revisión):
 
 GENERAL:
