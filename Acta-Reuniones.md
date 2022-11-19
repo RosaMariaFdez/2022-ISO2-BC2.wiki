@@ -293,4 +293,30 @@ Reunión realizada de 17:30 a 19:00 del 18 de Noviembre, con una duración de 1 
 
 * Mohamed Essalhi Ahamyan 
 
+# Reunión Nº4 – 18/10/2022 17:30
+
+## Orden del día: 
+
+1. Establecer requisitos calidad
+2. Establecer release plan
+3. Establecer costes por iteración y terminar calendario
+4. Esclarecer mejoras del nuevo plan con respecto al anterior 
+5. Termino de reunión y conclusiones
+
+## Asistentes: 
+
+* Alejandro Medina Valderas 
+
+* Carlos Fernández-Aparicio Margotón
+
+* Juan Caravantes Algaba  
+
+* Rosa María Fernández-Baíllo Callejas 
+
+* Diego Cordero Contreras 
+
+* Mohamed Essalhi Ahamyan 
+
+## 1.Establecer requisitos calidad
+
 
