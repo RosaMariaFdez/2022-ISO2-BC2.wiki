@@ -338,12 +338,12 @@ Damos por [finalizado](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/29)
 En la reunión anterior nos olvidamos de poner este punto, pero resolvimos el tema subiendo documentación al respecto en la [iteración 0](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/main/Iteraci%C3%B3n%200) . El plan contará con tres fases:
 
 * Versión Alfa: Publicada tras alcanzar el producto mínimo vital tras
-acabar la fase de construcción, el día x/x.
+acabar la fase de construcción, el día 13/12.
 * Versión Beta: Publicada tras analizar y corregir los errores de la
-versión beta durante la fase de transición, el día x/x. Los usuarios nos
+versión beta durante la fase de transición, el día 14/12. Los usuarios nos
 podrán seguir dando feedback sobre errores.
 * Versión Final: Publicada al acabar la fase de transición donde todos los
-errores tomados hasta el momento serán arreglados. Lanzada el día x/x
+errores tomados hasta el momento serán arreglados. Lanzada el día 19/12
 
 Con esto [terminaríamos](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/13) el punto, que queda concluído a las 10:40
 
