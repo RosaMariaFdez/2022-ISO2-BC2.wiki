@@ -336,10 +336,10 @@ En la reunión anterior nos olvidamos de poner este punto, pero resolvimos el te
 
 * Versión Alfa: Publicada tras alcanzar el producto mínimo vital tras
 acabar la fase de construcción, el día x/x.
-• Versión Beta: Publicada tras analizar y corregir los errores de la
+* Versión Beta: Publicada tras analizar y corregir los errores de la
 versión beta durante la fase de transición, el día x/x. Los usuarios nos
 podrán seguir dando feedback sobre errores.
-• Versión Final: Publicada al acabar la fase de transición donde todos los
+* Versión Final: Publicada al acabar la fase de transición donde todos los
 errores tomados hasta el momento serán arreglados. Lanzada el día x/x
 
 Con esto terminaríamos el punto, que queda concluído a las 10:40
