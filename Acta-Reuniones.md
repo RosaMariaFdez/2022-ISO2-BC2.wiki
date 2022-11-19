@@ -409,5 +409,26 @@ Reunión realizada de 10:00 a 12:35 del 18 de Noviembre, con una duración de 2 
 
 * Mohamed Essalhi Ahamyan 
 
+# Tutoría Nº2 – x/11/2022 20:00
+## Orden del día: 
 
+1. Dudas propuestas
+
+## Asistentes: 
+
+* Alejandro Medina Valderas 
+
+* Carlos Fernández-Aparicio Margotón
+
+* Juan Caravantes Algaba  
+
+* Rosa María Fernández-Baíllo Callejas 
+
+* Diego Cordero Contreras 
+
+* Mohamed Essalhi Ahamyan 
+
+## 1. Dudas
+Tenemos ciertas dudas que nos gustarían fueran resueltas:
+* ¿El release plan es factible a partir del día 13 de Diciembre?
 
