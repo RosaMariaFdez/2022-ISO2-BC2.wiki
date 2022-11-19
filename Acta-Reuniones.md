@@ -179,7 +179,7 @@ Tenemos así ya preparado todo para realizar el proceso unificado de desarrollo.
 
 No obstante, el día posterior al que realizamos esta reunión una tutoría, esperaremos confirmación de que todas las horas, requistos, cdu... para realziar el pud. Subimos de momento el excel sin terminar el desarrollo del pud.
 
-Este punto queda concluido a las 21:25.
+Este punto queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/36) a las 21:25.
 
 ## 3. Sacar conclusiones y terminar reunión
 
