@@ -73,3 +73,10 @@ DUEÑOS DE PILGRIMFY:
 RF7. Consultar estadísticas
 
 RF8. Promocionar negocios 
+
+
+## Aprendizaje de las Reuniones
+En las primeras reuniones no habíamos creado una trazabilidad con respecto a los aspectos que estamos realizando. 
+A partir de la reunión 4 empezamos a crear y asignar issues con respecto a las tareas de las reuniones para así saber el estado del proyecto y si se realizo en la reunión. Por este motivo, los issues de las anteriores versiones tendrán la etiqueta "bug"
+
+
