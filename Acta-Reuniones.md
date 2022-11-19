@@ -304,7 +304,8 @@ Reunión realizada de 17:30 a 19:00 del 18 de Noviembre, con una duración de 1 
 3. Establecer costes por iteración y terminar calendario
 4. Esclarecer mejoras del nuevo plan con respecto al anterior
 5. Crear issues anteriores reuniones 
-6. Termino de reunión y conclusiones
+6. Crear tabla de imputaciones
+7. Termino de reunión y conclusiones
 
 ## Asistentes: 
 
@@ -375,5 +376,38 @@ En las primeras dos reuniones no entendíamos muy bien el funciomiento de los "I
 Uno de estos issue de ejemplo sería el [siguiente](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/34).
 
 Queda concluído este punto a las 12:00
+
+## 6. Crear tabla de imputaciones
+En el excel de planificación, [iteración 0](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/main/Iteraci%C3%B3n%200), hemos creado la tabla de imputaciones para poder mantener el seguimiento activo de si las iteraciones se han completado a tiempo, y cada fase ha tenido el desarrollo estimado. 
+
+Esta tabla, se actualizará con el resto de excel al final de cada iteración para saber si es necesario algún cambio en la planificación.
+
+Queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/9) este punto a las 12:20.
+
+## 7. Término de reunión y conclusiones
+Esta ha sido, con diferencia, la reunión más larga mantenida hasta ahora. Esto ha sido debido a que, a pesar de que teníamos trabajo adelantado de la reunión mantenida ayer, ha habido que realizar mejoras y cambios en lo establecido hasta ahora. Esto incluía a todo lo que llevábamos hasta ahora para que no hubiera problemas el lunes 21 de Noviembre que es cuando de verdad empezamos con la iteración 1.
+
+Estos cambios nos han llevado mucho tiempo, pero también hemos podido añadir, por ejemplo, la tabla de imputaciones y algunos otros fixes para dejar lo hecho hasta ahora impoluto. 
+
+En resumen, ha sido una reunión muy productiva y creemos que completamente suficiente, para empezar de lleno con la iteración 1.
+
+Queda concluido este punto y por tanto la reunión a las 12:30
+
+## Conformidad con la reunión 
+
+Reunión realizada de 10:00 a 12:35 del 18 de Noviembre, con una duración de 2 hora y 35 minutos, declaran estar conformes: 
+
+* Alejandro Medina Valderas 
+
+* Carlos Fernández-Aparicio Margotón 
+
+* Juan Caravantes Algaba  
+
+* Rosa María Fernández-Baíllo Callejas 
+
+* Diego Cordero Contreras 
+
+* Mohamed Essalhi Ahamyan 
+
 
 
