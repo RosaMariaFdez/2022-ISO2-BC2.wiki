@@ -320,6 +320,12 @@ Reunión realizada de 17:30 a 19:00 del 18 de Noviembre, con una duración de 1 
 
 ## 1.Establecer requisitos calidad
 
-A la hora de la gestión de calidad 
+A la hora de la gestión de calidad, pensamos que para nuestra aplicación las características más importantes son:
+
+* Adecuación funcional, creemos que es muy importante que nuestro software cumpla con todos los requistios y se ejecute correctamente sin ningún tipo de error para el usuario. 
+
+* Mantenibilidad, para su correcto funcionamiento durante un periodo de tiempo establecido por el contrato, debemos poner empeño en que el programa sea reusablem, mantenible...
+
+* Seguridad, al tratarse nuestro software de una red social, consideramos muy importante la privacidad de los datos de cada usuario, pues es una aplicación donde probablemente se vaya a tratar con datos bancarios y personales.
 
 
