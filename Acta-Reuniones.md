@@ -367,4 +367,11 @@ También hemos modificado [los requisitos](https://github.com/RosaMariaFdez/2022
 
 Queda terminado este punto a las 11:47.
 
+## 5. Crear issues anteriores reuniones 
+En las primeras dos reuniones no entendíamos muy bien el funciomiento de los "Issues" de github, es por ello, que todo lo que en su momento cambiamos y/o añadimos, lo hemos creado en esta reunión como issue, con la etiqueta bug pues era un error no haberlo puesto antes, para un mejor seguimiento del proyecto. Estos issues serían **los que están entre el 31 y el 36**.
+
+Uno de estos issue de ejemplo sería el [siguiente](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/34).
+
+Queda concluído este punto a las 12:00
+
 
