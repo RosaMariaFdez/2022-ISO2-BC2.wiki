@@ -3,7 +3,7 @@
 
 * Secretario: Diego Cordero Contreras.
 
-* Desarolladores: 
+* Desarrolladores: 
 
    * Juan Caravantes Algaba. (Capacidad de edición y creación de apartados en wiki e issues otorgada por Directora)
 
@@ -74,7 +74,7 @@ RF7. Consultar estadísticas. Los dueños de Pilgrimfy podrán consultar las est
 
 RF8. Promocionar negocios. Los dueños de Pilgrimfy podrán realizar promociones a los negocios que consideren, ya sea por buenas valoraciones, más visitados…Depende de: RF7. 
 
-| CdU | Requisitos | it | Prioridad | Nombre | [Versión](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Control-de-Versiones) |
+| CdU | Requisitos | It | Prioridad | Nombre | [Versión](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Control-de-Versiones) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1 | RF.1 | It6 | 4 | Log in | |
 | 2 | RF.2 | It1 | 1 | Gestión de datos| |
@@ -89,20 +89,23 @@ RF8. Promocionar negocios. Los dueños de Pilgrimfy podrán realizar promociones
 
 * ## Cliente Dueño Negocio
 
-![image](https://user-images.githubusercontent.com/91323384/200409892-77a7b0be-9d2c-42bf-8900-23cae5f5b850.png)
+![DN](https://user-images.githubusercontent.com/115668275/202847074-3165cc80-9d14-4c47-91b1-e10840bd330b.png)
+
 
 * ## Cliente Dueño Pingrify
 
-![image](https://user-images.githubusercontent.com/91323384/200410014-99b18f7e-d591-4d64-b398-efd423633119.png)
+![image](https://user-images.githubusercontent.com/115668275/202847126-95bb6c3f-5c6c-48ca-b8a5-3e6c388ad4d5.png)
+
 
 * ## Cliente Peregrino
 
-![image](https://user-images.githubusercontent.com/91323384/200410113-7631451d-b012-4ea2-ba7c-0936586ebc01.png)
+![image](https://user-images.githubusercontent.com/115668275/202847156-dca4c0bd-1c2c-467b-824b-98a2c214790c.png)
 
 
 * ## Server
 
-![image](https://user-images.githubusercontent.com/91323384/200410181-94bb45d5-8b81-4e2e-82b2-5577ff94b8b6.png)
+![image](https://user-images.githubusercontent.com/115668275/202847186-7dff1482-4bc9-4e18-8841-210c35017636.png)
+
 
 # Estimación de tiempo
 Hemos realizado la siguiente estimación de tiempo. Se mostrarán varias tablas, una por cada aplicación y una para el servidor. Además, tendremos una tabla con el tiempo total agrupado por cada caso de uso, que será la que utilicemos para crear nuestra división de trabajo y el calendario.
@@ -112,4 +115,4 @@ Hemos realizado la siguiente estimación de tiempo. Se mostrarán varias tablas,
 # Anotaciones conforme a la forma de trabajo
 
 * Añadir los issues en las reuniones
-* Puede pasar que algunas tareas nos ocupen menos/mas horas que lo planificado, apuntarlo en los issues
+* Puede pasar que algunas tareas nos ocupen menos/mas horas que lo planificado, apuntarlo en los issues.
