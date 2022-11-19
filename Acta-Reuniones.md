@@ -36,9 +36,9 @@ Antes de la reunión, quedamos cada uno del equipo conformes, con leernos por nu
 
 Los puntos a aclarar dentro de los requisitos han sido sobre todo con respecto al tema de si debiere haber uno o dos tipos de usuario dentro de la aplicación debido a que existe la manera de crear puntos de interés. Finalmente, lo resolvimos diciendo que simplemente habrá un usuario que pueda ser los dos tipos de usuario, siempre y cuando pueda acreditar que tiene o maneja ese punto de interés (Así añadiendo los números de cuenta, de facturación o lo que fuese necesario según el BOE del momento). 
 
-[Adjuntamos a continuación](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/32) los requisitos acumulados. Esta lista no es evidentemente definitiva y está sujeta a cambios propuestos por el profesor: 
+Adjuntamos a continuación los requisitos acumulados. Esta lista no es evidentemente definitiva y está sujeta a cambios propuestos por el profesor: 
 
-[Requisitos Funcionales - Documentación Proyecto](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Documentación-del-proyecto#requisitos-funcionales-pendientes-de-revisión). Queda concluido este punto a las 18:55 horas del 17 de octubre. 
+[Requisitos Funcionales - Documentación Proyecto](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Documentación-del-proyecto#requisitos-funcionales-pendientes-de-revisión). Queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/32) este punto a las 18:55 horas del 17 de octubre. 
 
  
 
