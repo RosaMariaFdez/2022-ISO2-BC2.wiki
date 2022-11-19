@@ -84,7 +84,7 @@ Reunión realizada de 18:30 a 19:15 del 17 de octubre, con una duración de 45 m
 
 ## Orden del día:
 1. Revisar el diagrama de casos de usos realizado
-2. Comenzar desarrollo del PUD:
+2. Comenzar desarrollo con PUD:
    * Supuestos
      * Costes
      * Horas 
@@ -293,14 +293,15 @@ Reunión realizada de 17:30 a 19:00 del 18 de Noviembre, con una duración de 1 
 
 * Mohamed Essalhi Ahamyan 
 
-# Reunión Nº4 – 18/10/2022 17:30
+# Reunión Nº4 – 19/10/2022 10:00
 
 ## Orden del día: 
 
 1. Establecer requisitos calidad
 2. Establecer release plan
 3. Establecer costes por iteración y terminar calendario
-4. Esclarecer mejoras del nuevo plan con respecto al anterior 
+4. Esclarecer mejoras del nuevo plan con respecto al anterior
+5. Crear issues anteriores reuniones 
 5. Termino de reunión y conclusiones
 
 ## Asistentes: 
@@ -318,5 +319,7 @@ Reunión realizada de 17:30 a 19:00 del 18 de Noviembre, con una duración de 1 
 * Mohamed Essalhi Ahamyan 
 
 ## 1.Establecer requisitos calidad
+
+A la hora de la gestión de calidad 
 
 
