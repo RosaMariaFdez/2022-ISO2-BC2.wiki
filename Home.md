@@ -2,7 +2,7 @@
 
 Los integrantes del grupo son los siguientes:
 
-* Alejandro Medina Valderas.
+* [Alejandro Medina Valderas](https://www.linkedin.com/in/alejandro-medina-valderas-45685b257/)
 * [Carlos Fernández-Aparicio Margotón](https://www.linkedin.com/in/carlos-fern%C3%A1ndez-aparicio-margot%C3%B3n-3b6885221/).
 * [Juan Caravantes Algaba](https://www.linkedin.com/in/juan-caravantes-algaba-a525b8252)
 * [Rosa María Fernández-Baíllo Callejas](https://www.linkedin.com/in/rosa-mar%C3%ADa-fern%C3%A1ndez-ba%C3%ADllo-callejas-a60489253/). 
