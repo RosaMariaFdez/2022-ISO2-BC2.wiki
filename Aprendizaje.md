@@ -4,9 +4,7 @@ Este apartado lo vamos a dedicar a hacer una recopilación de las cosas que hemo
 ## Aprendizaje de los Requisitos Funcionales
 * A la hora de crear los requisitos hemos visto que es mejor crear pocos y extendernos en sus iteraciones con esos que tener muchos casos de uso diferentes y no centrarnos tanto en cada uno.
 
-Hemos pasado de:
-
-### Requisitos Funcionales:
+**Hemos pasado de los siguientes casos de uso:**
 
 GENERAL:
 
