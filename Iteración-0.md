@@ -102,7 +102,7 @@ RF8. Promocionar negocios. Los dueños de Pilgrimfy podrán realizar promociones
 ![image](https://user-images.githubusercontent.com/115668275/202847156-dca4c0bd-1c2c-467b-824b-98a2c214790c.png)
 
 
-* ## Aplicación Servidor
+* ## Servidor
 
 ![image](https://user-images.githubusercontent.com/115668275/202847186-7dff1482-4bc9-4e18-8841-210c35017636.png)
 
