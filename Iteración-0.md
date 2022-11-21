@@ -141,7 +141,6 @@ Se crearán las siguientes ramas:
         - Aplicación-Peregrino
         - Aplicación-DueñoNegocio
         - Aplicación-DueñoPilgrimfy
-        - Aplicación-Servidor
 - Rama Hotfix: Corrección de los defectos graves encontrados en producción 
 
 ## PROCESO DE CONSTRUCCIÓN DEL SISTEMA
