@@ -432,3 +432,32 @@ Reunión realizada de 10:00 a 12:35 del 18 de Noviembre, con una duración de 2 
 Tenemos ciertas dudas que nos gustarían fueran resueltas:
 * ¿El release plan es factible a partir del día 13 de Diciembre?
 
+# Reunión Nº1 – 17/10/2022 18:30
+
+## Orden del día: 
+
+1. Revisión progreso iteración 1
+
+2. Añadir pestaña en la wiki de gestión de la configuración 
+
+3. Revisar página wiki iteración 0
+
+4. Terminar la reunión y sacar conclusiones constructivas 
+
+## Asistentes: 
+
+* Alejandro Medina Valderas 
+
+* Carlos Fernández-Aparicio Margotón
+
+* Juan Caravantes Algaba  
+
+* Rosa María Fernández-Baíllo Callejas 
+
+* Diego Cordero Contreras 
+
+* Mohamed Essalhi Ahamyan
+
+## 1. Revisión del progreso sen iteración 1
+
+
