@@ -88,7 +88,7 @@ Para el almacenamiento y el control de versiones de las aplicaciones utilizaremo
 Se crearán las siguientes ramas: 
 - Ramas de desarrollo
     - Rama principal (Desarrollo) con la revisión de la aplicación durante el desarrollo o mantenimiento. Se corregirán los defectos no urgentes. 
-    - Una rama por cada iteración. Se creará con el formato “itX”
+    - Una rama por cada iteración por cada aplicación. Se creará con el formato “itX”-"NombreAplicacion"
     - Una rama para cada testing de una iteración. Se creará con el formato "itX-testing"
 - Ramas de release
     - Una rama para cada fase del plan de liberalización. Se creará con el formato “Release <NombreFase>”
