@@ -461,7 +461,7 @@ Tenemos ciertas dudas que nos gustarían fueran resueltas:
 ## 1. Revisión del progreso sen iteración 1
 Nos hemos reunido hoy principalmente, teniendo en cuenta que hace solo dos días que nos reunimos otra vez, primero por mantener el hábito de reunirnos los lunes, y segundo para comprobar si se ha avanzado conforme a lo previsto con la iteración 1.
 
-Para haber avanzado como lo previsto con la iteración 1, el equipo de Juan y Rosa y  de Mohamed y Carlos debían haber subido los [requisitos](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/24) y el [análisis]() respectivamente. Como esto ha ocurrido así, afirmamos que la planificación va conforme a lo previsto
+Para haber avanzado como lo previsto con la iteración 1, el equipo de Juan y Rosa y  de Mohamed y Carlos debían haber subido los [requisitos](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/24) y el [análisis](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/23) respectivamente. Como esto ha ocurrido así, afirmamos que la planificación va conforme a lo previsto
 
 Terminamos este punto a las 18:51
 
