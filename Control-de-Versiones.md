@@ -39,15 +39,15 @@ Además de las aplicaciones, los archivos y documentación que generemos llevar�
 
 ### Archivos de Visual Paradigm
 
-Cada archivo tendrá un nombre con el formato de la versión de la aplicación que esté implementando: <NombreAplicacion>_X.Y.Z.vpp
+Cada archivo tendrá un nombre con el formato de la versión de la aplicación que esté implementando: "NombreAplicacion"_X.Y.Z.vpp
 
-Los valores X.Y.Z corresponderán con la versión documentada de las funcionalidades de la aplicación hasta el momento.
+Los valores X.Y.Z corresponderán con la versión documentada de las funcionalidades de la aplicación hasta el momento nombradas anteriormente.
 
 El diagrama de casos de Uso tendrá el formato: Artefactos_X.Y.Z.vpp
 
 ### Archivo Excel
 
-Cada archivo Excel tendrá un nombre con el formato: <Planificación>_X.Y.Z.xlsx
+Cada archivo Excel tendrá un nombre con el formato: "Planificación"_X.Y.Z.xlsx
 
 V.1.1.0  -> Realización de la estimación del tiempo
 
@@ -65,8 +65,8 @@ V.1.6.0 -> Actualización con las imputaciones de la iteración 6, 7, 8
 
 ### Documentación
 
-Cada archivo de la documentación con respecto a la aplicación tendrá un nombre con el formato: Documentación <NombreAplicacion>_X.Y.Z.xlsx 
+Cada archivo de la documentación con respecto a la aplicación tendrá un nombre con el formato: Documentación "NombreAplicacion"_X.Y.Z.xlsx 
 
-Los valores X.Y.Z corresponderán con la versión documentada de las funcionalidades de la aplicación hasta el momento. 
+Los valores X.Y.Z corresponderán con la versión documentada de las funcionalidades de la aplicación hasta el momento nombradas anteriormente.
 
 
