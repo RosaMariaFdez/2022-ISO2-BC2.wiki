@@ -30,7 +30,6 @@ Los pasos para abordar un problema con PUD son:
 5. Estimar los esfuerzos para cada una de las disciplinas para cada uno de los CdU identificados.
 6. Planificar las secuencias de las iteraciones.
 7. Estimar el coste, duración y fecha final del proyecto.
-8. Ejecutar la ejecución del proyecto.
 
 # Requisitos Funcionales:
 
