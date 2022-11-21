@@ -148,7 +148,7 @@ Se crearán las siguientes ramas:
 Utilizaremos Maven para la construcción del sistema ejecutable al completo a partir de los distintos componentes generados. Gracias a Maven, podremos integrar estos componentes con la mínima recompilación.
 
 
-# PLAN DE LIBERALIZACIÓN 
+## PLAN DE LIBERALIZACIÓN 
 El proyecto tendrá un plan de liberalización que constará de tres fases: 
 
 * Versión Alfa: Publicada tras alcanzar el producto mínimo vital tras acabar la fase de construcción, el día 13/12.
