@@ -442,7 +442,9 @@ Tenemos ciertas dudas que nos gustarían fueran resueltas:
 
 3. Revisar página wiki iteración 0
 
-4. Terminar la reunión y sacar conclusiones constructivas 
+4. Añadir ramas de release
+
+5. Terminar la reunión y sacar conclusiones constructivas 
 
 ## Asistentes: 
 
@@ -479,16 +481,26 @@ Añadimos unos cuantos puntos y quitamos otros que han quedado obsoletos.
 
 Queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/48) este punto a las 19:04
 
-## 4. Terminar la reunión y sacar conclusiones constructivas 
+## 4. Añadir ramas de release
+Tal y como pone ne nuestra página de [gestión de la configuración](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n#ramificaci%C3%B3n), debemos tener las ramas de:
+* [Release Alfa](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/Release-Alfa)
+* [Release Beta](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/Release-Beta)
+* [Release Final](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/Release-Final)
+
+Creamos las ramas correspondientes y finalizamos con el punto
+
+Queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/49) este punto, a las 19:20.
+
+## 5. Terminar la reunión y sacar conclusiones constructivas 
 Esta ha sido una reunión tal vez algo menos productiva, peor que aún así nos ha servido para mantener el hábito a pesar de que hubiera menos cosas que hacer. Hemos podido también modificar ciertos aspectos, que por dejar atrás en otras reuniones, corrían riesgo de quedarse olvidados.
 
 Con esta reunión, aprendemos que no es necesario hacer reuniones unicamente cuando tengamos más cosas que hacer, si no, de forma habitual para no dejar que esas cosas se nos acumulen
 
-Queda conlcuido este punto a las 19:12
+Queda conlcuido este punto a las 19:25
 
 ## Conformidad con la reunión 
 
-Reunión realizada de 18:30 a 19:15 del 18 de Noviembre, con una duración de 45 minutos, declaran estar conformes: 
+Reunión realizada de 18:30 a 19:25 del 18 de Noviembre, con una duración de 55 minutos, declaran estar conformes: 
 
 * Alejandro Medina Valderas 
 
