@@ -463,9 +463,14 @@ Nos hemos reunido hoy principalmente, teniendo en cuenta que hace solo dos días
 
 Para haber avanzado como lo previsto con la iteración 1, el equipo de Juan y Rosa y  de Mohamed y Carlos debían haber subido los [requisitos](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/24) y el [análisis](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/23) respectivamente. Como esto ha ocurrido así, afirmamos que la planificación va conforme a lo previsto
 
-Terminamos este punto a las 18:51
+[Terminamos](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/it1) este punto a las 18:51
 
-## 2. Añadir pestaña en la wiki de gestión de la configuración 
+## 2. Editar la información en la wiki de gestión de la configuración 
+No nos convencía como estaba ahsta ahora puesto en nuestra wiki todo lo relacionado con la gestiónde la configuración, por lo que hemos decidido añadir una nueva pestaña con toda la inforamación al respecto. 
+
+Simplemente nos hemos puesto a ello y lo hemos terminado.
+
+Qeuda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n) este punto a las 18:57
 
 ## 3. Revisar página wiki iteración 0
 
