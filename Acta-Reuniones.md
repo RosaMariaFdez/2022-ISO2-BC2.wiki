@@ -432,7 +432,7 @@ Reunión realizada de 10:00 a 12:35 del 18 de Noviembre, con una duración de 2 
 Tenemos ciertas dudas que nos gustarían fueran resueltas:
 * ¿El release plan es factible a partir del día 13 de Diciembre?
 
-# Reunión Nº1 – 17/10/2022 18:30
+# Reunión Nº5 – 17/10/2022 18:30
 
 ## Orden del día: 
 
@@ -470,7 +470,37 @@ No nos convencía como estaba ahsta ahora puesto en nuestra wiki todo lo relacio
 
 Simplemente nos hemos puesto a ello y lo hemos terminado.
 
-Qeuda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n) este punto a las 18:57
+Queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n) este punto a las 18:57
 
 ## 3. Revisar página wiki iteración 0
+Como en anteriores reunión ya cambiamos la planifciación,aprovechamos en esta reunión para modificar todo lo que a posteriori sabemos que está mal de la [iteración 0](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Iteraci%C3%B3n-0) en nuestra wiki. Por ejemplo, hasta ahora no teníamos especificado la estimación de costes y tiempo en la wiki como tal, solo había un enlace a el documento correspondiente.
+
+Añadimos unos cuantos puntos y quitamos otros que han quedado obsoletos. 
+
+Queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/48) este punto a las 19:04
+
+## 4. Terminar la reunión y sacar conclusiones constructivas 
+Esta ha sido una reunión tal vez algo menos productiva, peor que aún así nos ha servido para mantener el hábito a pesar de que hubiera menos cosas que hacer. Hemos podido también modificar ciertos aspectos, que por dejar atrás en otras reuniones, corrían riesgo de quedarse olvidados.
+
+Con esta reunión, aprendemos que no es necesario hacer reuniones unicamente cuando tengamos más cosas que hacer, si no, de forma habitual para no dejar que esas cosas se nos acumulen
+
+Queda conlcuido este punto a las 19:12
+
+## Conformidad con la reunión 
+
+Reunión realizada de 18:30 a 19:15 del 18 de Noviembre, con una duración de 45 minutos, declaran estar conformes: 
+
+* Alejandro Medina Valderas 
+
+* Carlos Fernández-Aparicio Margotón 
+
+* Juan Caravantes Algaba  
+
+* Rosa María Fernández-Baíllo Callejas 
+
+* Diego Cordero Contreras 
+
+* Mohamed Essalhi Ahamyan 
+
+
 
