@@ -1,25 +1,3 @@
-# COMPONENTES Y ROLES
-* Directora: Rosa María Fernández-Baíllo Callejas.
-
-* Secretario: Diego Cordero Contreras.
-
-* Desarrolladores: 
-
-   * Juan Caravantes Algaba. (Capacidad de edición y creación de apartados en wiki e issues otorgada por Directora)
-
-   * Alejandro Medina Valderas.
-
-   * Carlos Fernández-Aparicio Margotón.
-
-   * Mohamed Essalhi Ahamyan.
-
-
-Las parejas de trabajo serán los siguientes:
-
-* Rosa María y Juan
-* Carlos y Mohamed
-* Alejandro y Diego
-
 # Metodología de trabajo (PUD)
 Los pasos para abordar un problema con PUD son:
 
@@ -27,9 +5,10 @@ Los pasos para abordar un problema con PUD son:
 2. Mapear los Requisitos Funcionales a Casos de Uso (CdU).
 3. Priorizar los CdU teniendo en cuenta los criterios establecidos, en nuestro caso, por dependencias entre ellos.
 4. Mapear los CdU a iteraciones.
-5. Estimar los esfuerzos para cada una de las disciplinas para cada uno de los CdU identificados.
-6. Planificar las secuencias de las iteraciones.
-7. Estimar el coste, duración y fecha final del proyecto.
+5. Diagrama general de los servicios a implementar
+6. Estimar los esfuerzos para cada una de las disciplinas para cada uno de los CdU identificados.
+7. Planificar las secuencias de las iteraciones.
+8. Estimar el coste, duración y fecha final del proyecto.
 
 # Requisitos Funcionales:
 
@@ -106,7 +85,60 @@ RF8. Promocionar negocios. Los dueños de Pilgrimfy podrán realizar promociones
 ![image](https://user-images.githubusercontent.com/115668275/202847186-7dff1482-4bc9-4e18-8841-210c35017636.png)
 
 
-# Estimación de tiempo
+# Estimación de esfuerzos 
 Hemos realizado la siguiente estimación de tiempo. Se mostrarán varias tablas, una por cada aplicación y una para el servidor. Además, tendremos una tabla con el tiempo total agrupado por cada caso de uso, que será la que utilicemos para crear nuestra división de trabajo y el calendario.
 
-([En la página de estimación de tiempo en Excel](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/main/Iteraci%C3%B3n%200/Estimaciones%20y%20calendario%20v.1.2.3.xlsx))
+
+
+## Dueño Negocio
+![DueñoNegocio](https://user-images.githubusercontent.com/92224831/203604993-a8779c7a-5c62-4f90-83c2-addf5511b6f4.png)
+
+## Dueño Pilgrimfy
+![DueñoPilgrimfy](https://user-images.githubusercontent.com/92224831/203605309-4aa18d86-af94-4f36-b128-6ef6b8f3ae96.png)
+
+## Peregrino 
+![Peregrino](https://user-images.githubusercontent.com/92224831/203605515-edaa4399-9fc5-40b4-8191-6df6c2299e78.png)
+
+## Servidor
+![Servidor](https://user-images.githubusercontent.com/92224831/203605653-89ffee01-17ab-496a-bb6e-83568c4ca405.png)
+
+## Diagrama general 
+![image](https://user-images.githubusercontent.com/92224831/203605828-26a7b864-3163-4215-b4ce-e8ffc362c203.png)
+
+# Planificación
+
+Las parejas de trabajo serán los siguientes:
+
+* Rosa María y Juan (Azul)
+* Carlos y Mohamed (Rojo)
+* Alejandro y Diego (Verde)
+
+
+# Calendario y costes
+
+Se ha realizado una planificación donde los costes de los trabajadores son los siguientes:
+- Analistas: 50$
+- Diseñadores: 40$
+- Programadores: 30$
+- Testers: 25$
+
+Los costes de los trabajadores son los siguientes:
+
+![image](https://user-images.githubusercontent.com/92224831/203610196-213e710f-28d6-4339-a886-3a70f6f86211.png)
+
+El coste por iteraciones es el siguiente:
+
+![image](https://user-images.githubusercontent.com/92224831/203612783-19b1bdf8-78bd-4a8e-8720-e15dfac8e3a5.png)
+
+**Por tanto, el coste del proyecto es de: 16230$**
+
+El calendario de trabajo es el siguiente:
+
+![image](https://user-images.githubusercontent.com/92224831/203613355-869d04f9-688e-4757-ac38-87236b3599ac.png)
+![image](https://user-images.githubusercontent.com/92224831/203613428-96dbe393-ab28-417e-ba1f-6f408f394190.png)
+
+
+
+
+
+
