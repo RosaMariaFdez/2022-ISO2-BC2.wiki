@@ -59,7 +59,7 @@ El diagrama de casos de Uso tendrá el formato: Artefactos_X.Y.Z.vpp
 
 #### Archivo Excel
 
-Cada archivo Excel tendrá un nombre con el formato: "Planificación"_X.Y.Z.xlsx
+Cada archivo Excel tendrá un nombre con el formato: "Estimaciones y calendario"_X.Y.Z.xlsx
 
 V.1.1.0  -> Realización de la estimación del tiempo
 
