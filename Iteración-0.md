@@ -88,6 +88,7 @@ RF8. Promocionar negocios. Los dueños de Pilgrimfy podrán realizar promociones
 # Estimación de esfuerzos 
 Hemos realizado la siguiente estimación de tiempo. Se mostrarán varias tablas, una por cada aplicación y una para el servidor. Además, tendremos una tabla con el tiempo total agrupado por cada caso de uso, que será la que utilicemos para crear nuestra división de trabajo y el calendario.
 
+[Archivo Excel con la estimación](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/main/Iteraci%C3%B3n%200/Estimaciones%20y%20calendario_V.1.2.4.xlsx)
 
 
 ## Dueño Negocio
