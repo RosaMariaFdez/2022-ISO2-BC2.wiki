@@ -51,7 +51,7 @@ Además de las aplicaciones, los archivos y documentación que generemos llevar�
 
 #### Archivos de Visual Paradigm
 
-Cada archivo tendrá un nombre con el formato de la versión de la aplicación que esté implementando: "NombreAplicacion"_X.Y.Z.vpp
+Cada archivo tendrá un nombre con el formato de la versión de la aplicación que esté implementando: "NombreAplicacion"X.Y.Z.vpp
 
 Los valores X.Y.Z corresponderán con la versión documentada de las funcionalidades de la aplicación hasta el momento nombradas anteriormente.
 
