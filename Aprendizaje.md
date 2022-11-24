@@ -75,8 +75,16 @@ RF7. Consultar estadísticas
 RF8. Promocionar negocios 
 
 
-## Aprendizaje de las Reuniones
+## Aprendizaje de las reuniones
 En las primeras reuniones no habíamos creado una trazabilidad con respecto a los aspectos que estamos realizando. 
 A partir de la reunión 4 empezamos a crear y asignar issues con respecto a las tareas de las reuniones para así saber el estado del proyecto y si se realizo en la reunión. Por este motivo, los issues de las anteriores versiones tendrán la etiqueta "bug"
+
+## Aprendizaje de las iteraciones
+Problemas con los que nos hemos ido encontrando al seguir la planificación de los que hemos ido aprendiendo:
+* 1: Empezamos haciendo un pull request por fase. A la fuerza descubrimos que solo se hace un pull request por iteración, y que además no tiene porqué haber tres ramas, si no que con tener una rama para el desarrollo y otra para eltesting sería suficiente.
+
+* 2: No debemos tener distintos archivos de visual paradigm por cada fase, si no que debemos tener el mismo archivo que ir compartiendo y editando para todas las aplicaciones (En este caso con distintas carpetas dentro del mismo archivo)
+
+* 3: Debemos tener tres ramas main, una por cada apicación. Hasta el moemnto de teminar la iteración 1 lo estábamos haciendo únicamente con un main
 
 
