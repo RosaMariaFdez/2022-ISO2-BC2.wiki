@@ -19,6 +19,8 @@ Cada aplicación llevará un versionado que dependerá de los requisitos impleme
 
 •	Z: patch: cambios para arreglar fallos 
 
+Nota: La versión inicial del patch será la 1.
+
 #### Dueños de negocios
 V.1.1.0  -> Realización del RF.2
 
@@ -87,16 +89,15 @@ Para el almacenamiento y el control de versiones de las aplicaciones utilizaremo
 ## RAMIFICACIÓN
 Se crearán las siguientes ramas: 
 - Ramas de desarrollo
-    - Rama principal (Desarrollo) con la revisión de la aplicación durante el desarrollo o mantenimiento. Se corregirán los defectos no urgentes. 
-    - Una rama por cada iteración por cada aplicación. Se creará con el formato “itX”-"NombreAplicacion"
-    - Una rama para cada testing de una iteración. Se creará con el formato "itX-testing"
+    - Rama principal de desarrollo. Se creará con el formato "itX".
+    - Una rama para cada testing de una iteración. Se creará con el formato "itX-testing".
 - Ramas de release
-    - Una rama para cada fase del plan de liberalización. Se creará con el formato “Release <NombreFase>”
+    - Una rama para cada fase del plan de liberalización. Se creará con el formato “Release <NombreFase>”.
         - Release Alfa
         - Release Beta
         - Release Final
 - Ramas de Aplicaciones:
-    - Una rama por cada aplicación a desarrollar:
+    - Una rama por cada aplicación:
         - Aplicación-Peregrino
         - Aplicación-DueñoNegocio
         - Aplicación-DueñoPilgrimfy
