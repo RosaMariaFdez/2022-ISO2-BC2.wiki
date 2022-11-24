@@ -114,8 +114,3 @@ El proyecto tendrá un plan de liberalización que constará de tres fases:
 * Versión Beta: Publicada tras analizar y corregir los errores de la versión beta durante la fase de transición, el día 14/12. Los usuarios nos podrán 
   seguir dando feedback sobre errores.
 * Versión Final: Publicada al acabar la fase de transición donde todos los errores tomados hasta el momento serán arreglados. Lanzada el día 16/12.
-
-Éste se puede consultar [aquí](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/main/Iteraci%C3%B3n%200/Planificacion%20v.2.2.1.pdf)
-
-
-
