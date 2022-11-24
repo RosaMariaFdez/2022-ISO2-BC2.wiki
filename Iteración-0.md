@@ -10,6 +10,14 @@ Los pasos para abordar un problema con PUD son:
 7. Planificar las secuencias de las iteraciones.
 8. Estimar el coste, duración y fecha final del proyecto.
 
+## Supuestos
+* Solo contamos horas enteras
+* Se trabajan 8 horas al día
+* Se trabajan festivos, y fines de semana solo si fuera necesario por motivos de fechas
+* Solo contamos días enteros
+* Si no se están solapando iteraciones, el día que termina una no se puede empezar otra
+
+
 # Requisitos Funcionales:
 
 GENERAL:
