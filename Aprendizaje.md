@@ -93,13 +93,17 @@ Hemos cometido errores en la planificación de la creación de ramas. Inicialmen
 * Una rama por iteración.
 * Una rama para el desarrollo de todo el proyecto.
 * Una rama por iteración para el testing.
-* Una rama por aplicación 
+* Una rama por aplicación.
+* Una rama hotfix.
+* Una rama para cada release. 
 
 Hemos eliminado la rama de desarrollo para todo el proyecto y las de iteraciones. Finalmente hemos aprendido que la rama de desarrollo es donde se desarrolla el proyecto por cada iteración y donde se realizarán los commits. Por tanto finalmente las ramas quedan así:
 
 * Una rama de desarrollo por cada iteración.
 * Una rama por iteración para el testing.
 * Una rama por aplicación.
+* Una rama hotfix.
+* Una rama para cada release. 
 
 ## Aprendizaje de pull request
 
