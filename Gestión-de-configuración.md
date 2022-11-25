@@ -79,7 +79,7 @@ V.1.6.0 -> Actualización con las imputaciones de la iteración 6, 7, 8
 
 #### Documentación
 
-Cada archivo de la documentación con respecto a la aplicación tendrá un nombre con el formato: Documentación "NombreAplicacion"_X.Y.Z.xlsx 
+Cada archivo de la documentación con respecto a la aplicación tendrá un nombre con el formato: Documentación "NombreAplicacion"_X.Y.Z.docx
 
 Los valores X.Y.Z corresponderán con la versión documentada de las funcionalidades de la aplicación hasta el momento nombradas anteriormente.
 
