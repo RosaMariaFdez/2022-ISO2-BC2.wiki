@@ -87,4 +87,24 @@ Problemas con los que nos hemos ido encontrando al seguir la planificación de l
 
 * 3: Debemos tener tres ramas main, una por cada aplicación. Hasta el momento de terminar la iteración 1 lo estábamos haciendo únicamente con un main
 
+## Aprendizaje de las ramas
+
+Hemos cometido errores en la planificación de la creación de ramas. Inicialmente teníamos:
+* Una rama por iteración.
+* Una rama para el desarrollo de todo el proyecto.
+* Una rama por iteración para el testing.
+* Una rama por aplicación 
+
+Hemos eliminado la rama de desarrollo para todo el proyecto y las de iteraciones. Finalmente hemos aprendido que la rama de desarrollo es donde se desarrolla el proyecto por cada iteración y donde se realizarán los commits. Por tanto finalmente las ramas quedan así:
+
+* Una rama de desarrollo por cada iteración.
+* Una rama por iteración para el testing.
+* Una rama por aplicación.
+
+## Aprendizaje de pull request
+
+Al inicio de la iteración 1, no hacíamos commits para subir archivos al proyecto, si no que realizábamos pull request a la rama de la iteración. Hemos aprendido que solo se realizan pull request a la rama de la aplicación correspondiente cuando se termina la iteración y que las modificaciones a las ramas de iteraciones se realizan mediante commits.  
+
+
+
 
