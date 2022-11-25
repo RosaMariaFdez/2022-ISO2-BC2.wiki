@@ -543,17 +543,17 @@ Reunión realizada de 18:30 a 19:25 del 18 de Noviembre, con una duración de 55
 * Mohamed Essalhi Ahamyan
 
 ## 1. Estudiar uso compartido de visual paradigm mediante team 
-Éste podíamos decir que ha sido uno de los grandes motivos por los cuales se ha convocado esta reunión "extraordinaria"; y es que en la clase de hoy hemos aprendido que no debemos hacer un archivo de visual paradigm distinto por fase de cada iteración, si noqeu todas las iteraciones de hecho deberían compartir mismo archivo. Para esto se nos han enseñado dos métodos:
+Éste podíamos decir que ha sido uno de los grandes motivos por los cuales se ha convocado esta reunión "extraordinaria"; y es que en la clase de hoy hemos aprendido que no debemos hacer un archivo de visual paradigm distinto por fase de cada iteración, si no que todas las iteraciones de hecho deberían compartir mismo archivo. Para esto se nos han enseñado dos métodos:
 * 1.Compartir el archivo exportado a XML por gitHub
-* 2.Usar el repositorio online propio de Visual paradaigm
-Hemos optado por la segunda opción que nos permitía una mejor colaboración. Esto no obstante nos ha lelvado un tedioso trabajo de investigación hasta que hemos conseguid por fin poder acceder al repostiorio que ha creado el compañero Juan.
+* 2.Usar el repositorio online propio de Visual paradigm
+Hemos optado por la segunda opción que nos permitía una mejor colaboración. Esto no obstante nos ha llevado un tedioso trabajo de investigación hasta que hemos conseguido por fin poder acceder al repositorio que ha creado el compañero Juan.
 
-Finalmente, como aputnaremos en la metodología, usaremos este tipo de repositorio para tarbajr con los archivos tipo .vpp.
+Finalmente, como apuntaremos en la metodología, usaremos este tipo de repositorio para trabajar con los archivos tipo .vpp.
 
-Queda concluído este punto a las 21:50
+Queda concluido este punto a las 21:50
 
 ## 2. Cambio estructural ramas
-En cuanto a las ramas también nos hemos dado cuenta de varios errores cometidos hasta ahora. Para empezar teníamos tres ramas por iteración, Iteración, iteración.testing, iteración-desarrollo, de las cuales, al menos una hemos descubierto no es necesaria. Solamente sería necesaria tener dos rmas , pues en una se van haciendo los commits y en otra se hace el testing. 
+En cuanto a las ramas también nos hemos dado cuenta de varios errores cometidos hasta ahora. Para empezar teníamos tres ramas por iteración, Iteración, iteración.testing, iteración-desarrollo, de las cuales, al menos una hemos descubierto no es necesaria. Solamente sería necesaria tener dos ramas , pues en una se van haciendo los commits y en otra se hace el testing. 
 
 Esto nos lleva a otro error cometido, y es que no hacíamos commits hasta ahora teníamos tres ramas porque usábamos una rama para meter cada fase, y después hacer pull request a la rama de iteración. Hoy también hemos aprendido que solo hay que hacer pull request una vez se termine la iteración y se haría al main. Lo que nos lleva a otro error, solo tenemos un main pero tenemos tres aplicaciones.
 
@@ -562,23 +562,23 @@ De esto podemos concluir varias cosas, primero, debemos borrar una de las ramas 
 Queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/65) este punto a las 22:10
 
 ## 3. Cambio versionado
-De nuevo tras lo aprendido en clase, hemos tenido que cambiar el modelo de versionado. Lo apuntamos en el apartado de controlde versiones de la wiki.
+De nuevo tras lo aprendido en clase, hemos tenido que cambiar el modelo de versionado. Lo apuntamos en el apartado de control de versiones de la wiki.
 
 Queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n#gesti%C3%B3n-de-versiones) este punto a las 22:15
 
 ## 4. Cambiar planificación por inconvenientes
 Como no hemos podido seguir la planificación debido a estos errores (Que en parte detectamos antes de la clase de hoy por lo que paramos antes, y hoy confirmamos esos errores).
 
-Para sobrepasar estos errores reharemos la planificación desde este punto, volverá a comenzar el desarrollo a partir del viernes 25 y trabajermos ese fin de semana a pesar de ser festivo para poder cumplir con la fecha establecida de entrega. Añadiremos que se pueda trabajar en fin de semana a los supeustos del PUD.
+Para sobrepasar estos errores reharemos la planificación desde este punto, volverá a comenzar el desarrollo a partir del viernes 25 y trabajaremos ese fin de semana a pesar de ser festivo para poder cumplir con la fecha establecida de entrega. Añadiremos que se pueda trabajar en fin de semana a los supuestos del PUD.
 
-Queda pendiente pues la modificación del excel. Esto nos lleva también a decir que hemos añadido las imputaciones, donde de hecho irá la modifiación de la planifiación.
+Queda pendiente la modificación del excel. Esto nos lleva también a decir que hemos añadido las imputaciones, donde de hecho irá la modificación de la planificación.
 
 Queda [conlcuido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/66) este punto a las 22:30
 ## 5. Terminar la reunión y sacar conclusiones constructivas 
-Esta ha sido más una reunión de urgencia para rápidamente poder solucionar un problema que nos ha surgido y que, junto a otro cúmulo de cosas ya acumuladas de antes, ha hehco que el grupo estuviera cerca de explotar. Por suerte, hemos sabido organizar las cosas y enetendernos hablando, compartiendo y sobretodo poniendo en claro todos los cambios que hay que realizar.
+Esta ha sido más una reunión de urgencia para rápidamente poder solucionar un problema que nos ha surgido y que, junto a otro cúmulo de cosas ya acumuladas de antes, ha hecho que el grupo estuviera cerca de explotar. Por suerte, hemos sabido organizar las cosas y entendernos hablando, compartiendo y sobre todo poniendo en claro todos los cambios que hay que realizar.
 
 Por tanto ha sido una reunión más que productiva.
-Queda conlcuido este punto a las 22:33
+Queda concluido este punto a las 22:33
 
 ## Conformidad con la reunión 
 
