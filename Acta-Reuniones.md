@@ -582,7 +582,7 @@ Queda concluido este punto a las 22:33
 
 ## Conformidad con la reunión 
 
-Reunión realizada de 20:30 a 22:33 del 18 de Noviembre, con una duración de 2 horas y 33 minutos, declaran estar conformes: 
+Reunión realizada de 20:30 a 22:33 del 24 de Noviembre, con una duración de 2 horas y 33 minutos, declaran estar conformes: 
 
 * Alejandro Medina Valderas 
 
@@ -647,12 +647,35 @@ Lo aclarado ha sido:
 * Haremos un diagrama, o los artefactos necesarios, por cada aplicación
 * Trabajaremos siempre sobre el mismo archivo vpp que se irá sobreescribiendo en el git
 
-Queda concluido este punto a las 19:25
+Queda concluido este punto a las 19:35
 
 ## 4. Corregir en iteración 1, archivo duplicado vpp
 
-Como hemos tenidoun cambio de metodología con respecto a los vpp en la iteración 1, se han generado dos vpp, uno siguiendo la metodología actual y otro siguiendo la antigua. No obstante ninguno tiene el nombre que debe, es por ello que borraremos los dos, haremos el commit correspondiente con el archivo correcto y después el merge con la aplicación correspondiente.
+Como hemos tenido un cambio de metodología con respecto a los vpp en la iteración 1, se han generado dos vpp, uno siguiendo la metodología actual y otro siguiendo la antigua. No obstante ninguno tiene el nombre que debe, es por ello que borraremos los dos, haremos el commit correspondiente con el archivo correcto y después el merge con la aplicación correspondiente.
 
 Queda [concluído](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/74) este punto a las 19:30
+
+## 5. Terminar la reunión y sacar conclusiones constructivas 
+
+En esta reunión hemos dado por finalziada del todo la iteración 1, sacado fallos, sacado conclusiones y conseguido experiencia para evitar más improvistos en las iteraciones siguientes. No ha sido una reunión muy larga pues solo teníamos que revisar y poner por escrito lo que hasta ahora habíamos conluído y/o aprendido. 
+
+Queda concluido este punto a las 18:40
+
+## Conformidad con la reunión 
+
+Reunión realizada de 19:00 a 19:35 del 28 de Noviembre, con una duración de 35 minutos, declaran estar conformes: 
+
+* Alejandro Medina Valderas 
+
+* Carlos Fernández-Aparicio Margotón 
+
+* Juan Caravantes Algaba  
+
+* Rosa María Fernández-Baíllo Callejas 
+
+* Diego Cordero Contreras 
+
+* Mohamed Essalhi Ahamyan 
+
 
 
