@@ -4,7 +4,7 @@ Realización de la iteración 1 correspondiente al caso de uso 2, "Gestión de d
 
 # Análisis
 
-Se han creado las siguientes clases:
+Se ha creado el siguiente diagrama de análisis con las siguientes clases:
 - IU_GESTOR, clase principal encargada de la realización de todos los métodos. 
 - Usuarios, datos de los usuarios. 
 - Rutas, datos de las rutas
