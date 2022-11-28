@@ -1,4 +1,4 @@
-# Reunión Nº1 – 17/10/2022 18:30
+# **Reunión Nº1 – 17/10/2022 18:30**
 
 ## Orden del día: 
 
@@ -24,7 +24,7 @@
 
 * Mohamed Essalhi Ahamyan 
 
-## Punto 1 ”Crear un orden establecido para las reuniones” **negrita**
+## Punto 1 ”Crear un orden establecido para las reuniones” 
 
 Hemos creado un hábito para hacer las reuniones de forma híbrida (Presencial/online) los lunes a las 18:30. De forma excepcional, si fuere necesario cambiar la hora o el día de la reunión, añadiremos en el apartado de conformidad en la reunión en qué fecha y hora se ha realizado.
 
@@ -81,7 +81,7 @@ Reunión realizada de 18:30 a 19:15 del 17 de octubre, con una duración de 45 m
 * Mohamed Essalhi Ahamyan 
 
 
-# Reunión Nº2 – 08/11/2022 20:00
+# **Reunión Nº2 – 08/11/2022 20:00**
 
 
 ## Orden del día:
