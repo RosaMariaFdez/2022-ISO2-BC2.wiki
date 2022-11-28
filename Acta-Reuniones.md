@@ -606,7 +606,7 @@ Reunión realizada de 20:30 a 22:33 del 18 de Noviembre, con una duración de 2 
 
 3. Revisar metodología con respecto al repositorio vpp
 
-4. Revisar metodología con respecto al repositorio vpp
+4. Corregir en iteración 1, archivo duplicado vpp
 
 5. Terminar la reunión y sacar conclusiones constructivas 
 
@@ -630,12 +630,29 @@ Como tenemos puesto en los supuestos, las imputaciones, o el [excel](https://git
 
 Nos surge la duda de si debemos o no especifiacr que ha psado con esos horarios que no hemos podido cumplir.De momento hemos dejado espacios en blanco en los que se espcifica "Error de planificación.
 
-Queda [concluído](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/72) este punto a las 18:15.
+Queda [concluído](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/72) este punto a las 19:15.
 
 ## 2. Creación página iteración 2:
 
 Como hemos empezado oficialmente con la iteración 2, hemos creado su página correspondiente de documentación en la wiki.
 
-Queda este punto [concluído](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/73) a las 18:20
+Queda este punto [concluído](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/73) a las 19:20
+
+## 3. Revisar metodología con respecto al repositorio vpp:
+
+Hemos estado desde la implementación de la iteración 1, con el repositorio de la app vpp; y nos han surgido dudas qeu resolvemos ahora en la reunión. 
+
+Lo aclarado ha sido:
+
+* Haremos un diagrama, o los artefactos necesarios, por cada aplicación
+* Trabajaremos siempre sobre el mismo archivo vpp que se irá sobreescribiendo en el git
+
+Queda concluido este punto a las 19:25
+
+## 4. Corregir en iteración 1, archivo duplicado vpp
+
+Como hemos tenidoun cambio de metodología con respecto a los vpp en la iteración 1, se han generado dos vpp, uno siguiendo la metodología actual y otro siguiendo la antigua. No obstante ninguno tiene el nombre que debe, es por ello que borraremos los dos, haremos el commit correspondiente con el archivo correcto y después el merge con la aplicación correspondiente.
+
+Queda [concluído]() este punto a las 19:30
 
 
