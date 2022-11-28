@@ -653,6 +653,6 @@ Queda concluido este punto a las 19:25
 
 Como hemos tenidoun cambio de metodología con respecto a los vpp en la iteración 1, se han generado dos vpp, uno siguiendo la metodología actual y otro siguiendo la antigua. No obstante ninguno tiene el nombre que debe, es por ello que borraremos los dos, haremos el commit correspondiente con el archivo correcto y después el merge con la aplicación correspondiente.
 
-Queda [concluído]() este punto a las 19:30
+Queda [concluído](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/74) este punto a las 19:30
 
 
