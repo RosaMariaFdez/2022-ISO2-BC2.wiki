@@ -15,3 +15,10 @@ Se han creado las siguientes clases:
 En la versión Análisis v.1.1.1
 
 # Diseño
+
+# Implementación
+
+# Pruebas
+
+Se han realizado pruebas de cada una de las clases generadas en la implementación. 
+[Cerrado en Issue #69](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/69)
