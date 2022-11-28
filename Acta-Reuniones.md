@@ -24,7 +24,7 @@
 
 * Mohamed Essalhi Ahamyan 
 
-## Punto 1 ”Crear un orden establecido para las reuniones”
+## Punto 1 ”Crear un orden establecido para las reuniones” **negrita**
 
 Hemos creado un hábito para hacer las reuniones de forma híbrida (Presencial/online) los lunes a las 18:30. De forma excepcional, si fuere necesario cambiar la hora o el día de la reunión, añadiremos en el apartado de conformidad en la reunión en qué fecha y hora se ha realizado.
 
