@@ -12,7 +12,6 @@ Se han creado las siguientes clases:
 - Puntos de interés, datos de los puntos de interés.
 
 [Cerrado en Issue #23](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/23) 
-En la versión Análisis v.1.1.1
 
 # Diseño
 
@@ -21,4 +20,5 @@ En la versión Análisis v.1.1.1
 # Pruebas
 
 Se han realizado pruebas de cada una de las clases generadas en la implementación. 
+
 [Cerrado en Issue #69](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/69)
