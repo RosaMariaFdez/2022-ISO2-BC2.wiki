@@ -24,7 +24,7 @@
 
 * Mohamed Essalhi Ahamyan 
 
-## Punto 1” Crear un orden establecido para las reuniones”
+## Punto 1 ”Crear un orden establecido para las reuniones”
 
 Hemos creado un hábito para hacer las reuniones de forma híbrida (Presencial/online) los lunes a las 18:30. De forma excepcional, si fuere necesario cambiar la hora o el día de la reunión, añadiremos en el apartado de conformidad en la reunión en qué fecha y hora se ha realizado.
 
@@ -595,4 +595,47 @@ Reunión realizada de 20:30 a 22:33 del 18 de Noviembre, con una duración de 2 
 * Diego Cordero Contreras 
 
 * Mohamed Essalhi Ahamyan 
+
+# Reunión Nº7 – 28/10/2022 19:00
+
+## Orden del día: 
+
+1. Revisar imputaciones
+
+2. Creación página iteración 2
+
+3. Revisar metodología con respecto al repositorio vpp
+
+4. Revisar metodología con respecto al repositorio vpp
+
+5. Terminar la reunión y sacar conclusiones constructivas 
+
+## Asistentes: 
+
+* Alejandro Medina Valderas 
+
+* Carlos Fernández-Aparicio Margotón
+
+* Juan Caravantes Algaba  
+
+* Rosa María Fernández-Baíllo Callejas 
+
+* Diego Cordero Contreras 
+
+* Mohamed Essalhi Ahamyan 
+
+## 1. Revisar imputaciones:
+
+Como tenemos puesto en los supuestos, las imputaciones, o el [excel](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/main/Iteraci%C3%B3n%200/Estimaciones%20y%20calendario%20v.1.2.3.xlsx) con las mismas, se actualizará al final de la iteración y se subirá con un commit a la iteración 0. En este podnremos lo que realmente nos ha lllevado, en cuestón de tiempo, cada fase de la iteración y si ha habido algún cambio notorio en la planificación final.
+
+Nos surge la duda de si debemos o no especifiacr que ha psado con esos horarios que no hemos podido cumplir.De momento hemos dejado espacios en blanco en los que se espcifica "Error de planificación.
+
+Queda [concluído](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/72) este punto a las 18:15.
+
+## 2. Creación página iteración 2:
+
+Como hemos empezado oficialmente con la iteración 2, hemos creado su página correspondiente de documentación en la wiki.
+
+Queda este punto [concluído](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/73) a las 18:20
+
 
