@@ -2,6 +2,10 @@ Realización de la iteración 1 correspondiente al caso de uso 2, "Gestión de d
 
 # Requisitos
 
+Se han capturado los requisitos para la iteración e incluido en el archivo de paradigm correspondiente.
+
+[Cerrado el Issue #22](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/22)
+
 # Análisis
 
 Se ha creado el siguiente diagrama de clases de análisis con las siguientes clases:
@@ -11,14 +15,16 @@ Se ha creado el siguiente diagrama de clases de análisis con las siguientes cla
 - Negocio, datos del negocio
 - Puntos de interés, datos de los puntos de interés.
 
-[Cerrado en Issue #23](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/23) 
+[Cerrado el Issue #23](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/23) 
 
 # Diseño
+
 Se ha implementado el diagrama de clases de diseño con las clases anteriormente mencionadas, se han definido los atributos que ha de tener cada clase, las relaciones existentes entre cada clase y los métodos que se han de implementar para alcanzar la funcionalidad deseada.
 
 [Cerrado Issue #24](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/24)
 
 # Implementación
+
 Hemos intentado generar el código a partir de los diagramas anteriores pero al estar en un archivo paradigm diferente al usado al inicio del proyecto no hemos podido avanzar. Hemos creado el proyecto en maven y dejado todo preparado para cuando se solucione el problema de archivos y versiones; pendiente de revisión.
 
 Tras un cambio en la planificación, una resolución del problema de archivos y trabajo en el fin de semana, se ha solucionado este contratiempo. Implementación completada correctamente.
