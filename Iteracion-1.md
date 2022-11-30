@@ -16,6 +16,8 @@ Se ha creado el siguiente diagrama de clases de análisis con las siguientes cla
 # Diseño
 Se ha implementado el diagrama de clases de diseño con las clases anteriormente mencionadas, se han definido los atributos que ha de tener cada clase, las relaciones existentes entre cada clase y los métodos que se han de implementar para alcanzar la funcionalidad deseada.
 
+[Cerrado Issue #24](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/24)
+
 # Implementación
 Hemos intentado generar el código a partir de los diagramas anteriores pero al estar en un archivo paradigm diferente al usado al inicio del proyecto no hemos podido avanzar. Hemos creado el proyecto en maven y dejado todo preparado para cuando se solucione el problema de archivos y versiones; pendiente de revisión.
 
