@@ -4,6 +4,10 @@ Realización de la iteración 3 correspondiente al caso de uso 3.
 
 Se han capturado los requisitos correspondiente y han sido incluidos en el archivo de paradigm correspondiente. 
 
+![image](https://user-images.githubusercontent.com/115668275/205456898-cf0bf19b-dbc1-45d9-854b-0a87ad21705d.png)
+
+[Cerrado issue #80](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/80)
+
 # Análisis
 
 # Diseño
