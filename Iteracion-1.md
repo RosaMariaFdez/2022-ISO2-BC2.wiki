@@ -4,6 +4,9 @@ Realización de la iteración 1 correspondiente al caso de uso 2, "Gestión de d
 
 Se han capturado los requisitos para la iteración e incluido en el archivo de paradigm correspondiente.
 
+![image](https://user-images.githubusercontent.com/115668275/205456859-942c6fd9-23f0-4078-8e14-754ea8249b7b.png)
+
+
 [Cerrado el Issue #22](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/22)
 
 # Análisis
