@@ -7,14 +7,14 @@ Se han capturado los requisitos correspondiente y han sido incluidos en el archi
 # Análisis
 Hemos realizado el diagrama de análisis correspondiente a esta iteración
 
-![image](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/img/an%C3%A1lisis%20rf.7.PNG)
+![análisis rf 7](https://user-images.githubusercontent.com/72565739/205464054-55499291-6b39-421f-9ad4-4f84d3ea91b4.PNG)
 
 [Cerrado issue #86](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/86)
 
 # Diseño
 Se ha realizado el diseño de las ofertas y lo demás correspondiente a esta iteración.
 
-![image](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/img/dise%C3%B1o%20rf.7.PNG)
+![diseño rf 7](https://user-images.githubusercontent.com/72565739/205464059-9d3249aa-a828-4c34-9b61-dead936f4bb3.PNG)
 
 Cerrado issue [#87](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/87) 
 
