@@ -6,7 +6,7 @@ Se han capturado los requisitos correspondiente y han sido incluidos en el archi
 
 ![image](https://user-images.githubusercontent.com/115668275/205456898-cf0bf19b-dbc1-45d9-854b-0a87ad21705d.png)
 
-[Cerrado issue #80](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/80)
+[Cerrado issue #75](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/75)
 
 # Análisis
 
@@ -15,7 +15,7 @@ Se ha realizado el diseño de las ofertas y lo demás correspondiente a esta ite
 
 ![image](https://user-images.githubusercontent.com/115668275/205456618-f5571441-9bfc-4b03-8ea4-9dd77499e0c5.png)
 
-Cerrado issue [#75](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/75) 
+Cerrado issue [#77]() 
 
 # Implementación 
 
