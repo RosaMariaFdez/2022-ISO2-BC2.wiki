@@ -10,6 +10,7 @@ Se han capturado los requisitos correspondiente y han sido incluidos en el archi
 
 # Análisis
 Hemos realizado el diagrama de análisis correspondiente a esta iteración
+![image](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/img/it3.PNG)
 [Cerrado issue #76](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/76)
 # Diseño
 Se ha realizado el diseño de las ofertas y lo demás correspondiente a esta iteración.
