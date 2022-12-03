@@ -4,6 +4,8 @@ Realización de la iteración 5 correspondiente al caso de uso 7.
 
 Se han capturado los requisitos correspondiente y han sido incluidos en el archivo de paradigm correspondiente. 
 
+[Cerrado issue #85](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/85)
+
 # Análisis
 Hemos realizado el diagrama de análisis correspondiente a esta iteración
 
