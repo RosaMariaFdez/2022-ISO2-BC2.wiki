@@ -10,7 +10,8 @@ Se han capturado los requisitos correspondiente y han sido incluidos en el archi
 
 # Análisis
 Hemos realizado el diagrama de análisis correspondiente a esta iteración
-![image](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/img/it3.PNG)
+
+![it3](https://user-images.githubusercontent.com/72565739/205464008-9d547e38-f617-4861-97d2-372ebeec1d69.PNG)
 
 [Cerrado issue #76](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/76)
 # Diseño
