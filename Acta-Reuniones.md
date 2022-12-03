@@ -189,7 +189,7 @@ Concluimos la reunión habiendo termiando el maepo de casos de requisitos a caso
 
 ## Conformidad con la reunión 
 
-Reunión realizada de 20:00 a 21:35 del 18 de Noviembre, con una duración de 1 hora y 35 minutos, declaran estar conformes: 
+Reunión realizada de 20:00 a 21:35 del 08 de Noviembre, con una duración de 1 hora y 35 minutos, declaran estar conformes: 
 
 * Alejandro Medina Valderas 
 
@@ -203,7 +203,7 @@ Reunión realizada de 20:00 a 21:35 del 18 de Noviembre, con una duración de 1 
 
 * Mohamed Essalhi Ahamyan 
 
-# Reunión Nº3 – 18/10/2022 17:30
+# Reunión Nº3 – 18/11/2022 17:30
 
 ## Orden del día: 
 
@@ -295,7 +295,7 @@ Reunión realizada de 17:30 a 19:00 del 18 de Noviembre, con una duración de 1 
 
 * Mohamed Essalhi Ahamyan 
 
-# Reunión Nº4 – 19/10/2022 10:00
+# Reunión Nº4 – 19/11/2022 10:00
 
 ## Orden del día: 
 
@@ -395,7 +395,7 @@ Queda concluido este punto y por tanto la reunión a las 12:30
 
 ## Conformidad con la reunión 
 
-Reunión realizada de 10:00 a 12:35 del 18 de Noviembre, con una duración de 2 hora y 35 minutos, declaran estar conformes: 
+Reunión realizada de 10:00 a 12:35 del 19 de Noviembre, con una duración de 2 hora y 35 minutos, declaran estar conformes: 
 
 * Alejandro Medina Valderas 
 
@@ -432,7 +432,7 @@ Reunión realizada de 10:00 a 12:35 del 18 de Noviembre, con una duración de 2 
 Tenemos ciertas dudas que nos gustarían fueran resueltas:
 * ¿El release plan es factible a partir del día 13 de Diciembre?
 
-# Reunión Nº5 – 17/10/2022 18:30
+# Reunión Nº5 – 21/11/2022 18:30
 
 ## Orden del día: 
 
@@ -460,7 +460,7 @@ Tenemos ciertas dudas que nos gustarían fueran resueltas:
 
 * Mohamed Essalhi Ahamyan
 
-## 1. Revisión del progreso sen iteración 1
+## 1. Revisión del progreso en iteración 1
 Nos hemos reunido hoy principalmente, teniendo en cuenta que hace solo dos días que nos reunimos otra vez, primero por mantener el hábito de reunirnos los lunes, y segundo para comprobar si se ha avanzado conforme a lo previsto con la iteración 1.
 
 Para haber avanzado como lo previsto con la iteración 1, el equipo de Juan y Rosa y  de Mohamed y Carlos debían haber subido los [requisitos](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/24) y el [análisis](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/23) respectivamente. Como esto ha ocurrido así, afirmamos que la planificación va conforme a lo previsto
@@ -500,7 +500,7 @@ Queda conlcuido este punto a las 19:25
 
 ## Conformidad con la reunión 
 
-Reunión realizada de 18:30 a 19:25 del 18 de Noviembre, con una duración de 55 minutos, declaran estar conformes: 
+Reunión realizada de 18:30 a 19:25 del 21 de Noviembre, con una duración de 55 minutos, declaran estar conformes: 
 
 * Alejandro Medina Valderas 
 
@@ -514,7 +514,7 @@ Reunión realizada de 18:30 a 19:25 del 18 de Noviembre, con una duración de 55
 
 * Mohamed Essalhi Ahamyan 
 
-# Reunión Nº6 – 24/10/2022 20:30
+# Reunión Nº6 – 24/11/2022 20:30
 
 ## Orden del día: 
 
@@ -596,7 +596,7 @@ Reunión realizada de 20:30 a 22:33 del 24 de Noviembre, con una duración de 2 
 
 * Mohamed Essalhi Ahamyan 
 
-# Reunión Nº7 – 28/10/2022 19:00
+# Reunión Nº7 – 28/11/2022 19:00
 
 ## Orden del día: 
 
@@ -678,7 +678,7 @@ Reunión realizada de 19:00 a 19:35 del 28 de Noviembre, con una duración de 35
 * Mohamed Essalhi Ahamyan 
 
 
-# **Reunión Nº2 – 08/11/2022 20:00**
+# **Reunión Nº2 – 05/12/2022 20:00**
 
 
 ## Orden del día:
