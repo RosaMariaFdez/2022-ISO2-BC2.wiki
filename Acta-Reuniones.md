@@ -684,3 +684,4 @@ Reunión realizada de 19:00 a 19:35 del 28 de Noviembre, con una duración de 35
 ## Orden del día:
 1. Diagramas, uno para todos o uno por cliente otro por servidor. Iteración 5 (Medina)
 2. Un archivo para cada aplicación o uno para todo. (Un vpp para cada aplicación)
+3. Pull request iteración 1
