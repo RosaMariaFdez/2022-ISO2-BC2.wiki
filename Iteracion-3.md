@@ -15,7 +15,7 @@ Se ha realizado el diseño de las ofertas y lo demás correspondiente a esta ite
 
 ![image](https://user-images.githubusercontent.com/115668275/205456618-f5571441-9bfc-4b03-8ea4-9dd77499e0c5.png)
 
-Cerrado issue [#77](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/77) 
+Cerrado issue [#75](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/75) 
 
 # Implementación 
 
