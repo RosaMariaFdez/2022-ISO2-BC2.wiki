@@ -13,7 +13,10 @@ Hemos realizado el diagrama de análisis correspondiente a esta iteración
 [Cerrado issue #81](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/81)
 
 # Diseño
+Se ha realizado el diseño de las ofertas y lo demás correspondiente a esta iteración.
+![image](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/img/dise%C3%B1o%20rf.5.PNG)
 
+[Cerrado issue #81](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/82)
 # Implementación 
 
 # Pruebas
