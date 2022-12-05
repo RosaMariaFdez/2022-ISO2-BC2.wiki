@@ -715,4 +715,13 @@ También teníamos este dilema, que ha quedado resuelto pronto, pues hemos decid
 Queda concluído este punto a las 18:18
 
 ## 3. Un archivo para cada aplicación o uno para todo.
-Otra decisión a tomar sería al de hacer un archivo vpp
+Otra decisión a tomar sería al de hacer un archivo vpp por aplicación o tenerlo tal cual lo tenemos ahora mismo, un vpp único para todas las aplicaciones, separado dentro del propio vpp por carpetas, o hacer tres archivos vppp, uno por cada aplicación. 
+
+Esta decisión ha salido a favor de hacer tres archivos, para eso tendremos que actualziar nuestra metodología, seguiremos trabajando en el mismo repositorio de vpp, pues no nos ha resultaod sencillo hacer otros dos repositorios para compartir los esquemas. un avez terminemos cada iteración, scaremos del repositorio de vpp los diagramas correspondientes a la iteración, crearemos un archivo vpp a parte con estos y lo subiremos a github.
+
+Queda concluido este punto a las 18:22
+
+## 4. Pull request iteración 1
+En su momento, cuando terminamos  la iteración 1, la estrucutra de ramas era distinta, con lo que hicimos un pull request erróneo, que tal vez ahora habría que cambiar, pero realmente seguimos trabajando con los diagramas de esa iteración sin ningún problema. Queda apuntado como duda a preguntar en la siguiente tutoría que hacemos.
+
+Queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/95) este punto a las 18:30   
