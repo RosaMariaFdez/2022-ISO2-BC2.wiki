@@ -20,6 +20,9 @@ Se ha creado el siguiente diagrama de clases de análisis con las siguientes cla
 - Negocio, datos del negocio
 - Puntos de interés, datos de los puntos de interés.
 
+![image](https://user-images.githubusercontent.com/92224831/205679010-871855e7-31b1-4690-917b-32d4ea3f69ae.png)
+
+
 [Cerrado el Issue #23](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/23) 
 
 # Diseño  
