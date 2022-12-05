@@ -684,7 +684,7 @@ Reunión realizada de 19:00 a 19:35 del 28 de Noviembre, con una duración de 35
 
 ## Orden del día:
 1. Diagramas, uno para todos o uno por cliente otro por servidor.
-2. Sobreescribimos los diagramas o cada diagrama de la iteración es independiente
+2. ¿Sobreescribimos los diagramas o cada diagrama de la iteración es independiente?
 3. Un archivo para cada aplicación o uno para todo. (Un vpp para cada aplicación)
 4. Pull request iteración 1
 5. Añadir un slidebar para ver mejor la wiki (https://github.com/RosaMariaFdez/test/wiki) 
@@ -704,9 +704,15 @@ Reunión realizada de 19:00 a 19:35 del 28 de Noviembre, con una duración de 35
 
 * Mohamed Essalhi Ahamyan 
 
-##1.Diagramas, uno para todos o uno por cliente otro por servidor.
+## 1. Diagramas, uno para todos o uno por cliente otro por servidor.
 Nos hemos encontrado con una inconsistencia a la hora de realizar los diagramas, y es que algunas parejas hacían un diagrama por aplicación y otras un diagrama por aplicación y otro por servidor. Hemos resuelto este dilema en la reunión, aclarando que a partir de ahora solo se hará un diagrama por aplicación y servidor.
 
 Queda concluido este punto a las 18:12
 
-##2.
+## 2. ¿Sobreescribimos los diagramas vpp por iteración, o cada diagrama de la iteración es independiente?
+También teníamos este dilema, que ha quedado resuelto pronto, pues hemos decidido que al final lo mejor será tener únicamente un archivo en cada rama de aplicación, que se correspondiente al de la última iteración (que al final involucra al resto)
+
+Queda concluído este punto a las 18:18
+
+## 3. Un archivo para cada aplicación o uno para todo.
+Otra decisión a tomar sería al de hacer un archivo vpp
