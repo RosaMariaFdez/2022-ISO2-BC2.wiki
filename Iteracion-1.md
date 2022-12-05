@@ -1,6 +1,7 @@
 Realización de la iteración 1 correspondiente al caso de uso 2, "Gestión de datos". Para la gestión de datos por parte de los dueños de negocios
 
-# Requisitos
+# Requisitos  
+Realizado por Rosa y Juan
 
 Se han capturado los requisitos para la iteración e incluido en el archivo de paradigm correspondiente.
 
@@ -9,7 +10,8 @@ Se han capturado los requisitos para la iteración e incluido en el archivo de p
 
 [Cerrado el Issue #22](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/22)
 
-# Análisis
+# Análisis  
+Realizado por Carlos y Mohamed
 
 Se ha creado el siguiente diagrama de clases de análisis con las siguientes clases:
 - IU_GESTOR, clase principal encargada de la realización de todos los métodos. 
@@ -20,13 +22,15 @@ Se ha creado el siguiente diagrama de clases de análisis con las siguientes cla
 
 [Cerrado el Issue #23](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/23) 
 
-# Diseño
+# Diseño  
+Realizado por Diego y Alejandro
 
 Se ha implementado el diagrama de clases de diseño con las clases anteriormente mencionadas, se han definido los atributos que ha de tener cada clase, las relaciones existentes entre cada clase y los métodos que se han de implementar para alcanzar la funcionalidad deseada.
 
 [Cerrado Issue #24](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/24)
 
-# Implementación
+# Implementación  
+Realizado por Rosa y Juan
 
 Hemos intentado generar el código a partir de los diagramas anteriores pero al estar en un archivo paradigm diferente al usado al inicio del proyecto no hemos podido avanzar. Hemos creado el proyecto en maven y dejado todo preparado para cuando se solucione el problema de archivos y versiones; pendiente de revisión.
 
@@ -34,8 +38,9 @@ Tras un cambio en la planificación, una resolución del problema de archivos y 
 
 [Cerrado Issue #68](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/68)
 
-# Pruebas
+# Pruebas  
+Realizado por Carlos y Mohamed
 
-Se han realizado pruebas de cada una de las clases generadas en la implementación. 
+Se han realizado pruebas de cada una de las clases generadas en la implementación. Hemos tenido un contratiempo debido a un fallo en la planificación que ha sido finalmente solucionado.
 
 [Cerrado en Issue #69](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/69)
