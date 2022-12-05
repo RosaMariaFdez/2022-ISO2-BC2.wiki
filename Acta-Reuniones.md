@@ -657,7 +657,7 @@ Queda [pendiente](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/74) este
 
 ## 5. Terminar la reunión y sacar conclusiones constructivas 
 
-En esta reunión hemos dado por finalziada del todo la iteración 1, sacado fallos, sacado conclusiones y conseguido experiencia para evitar más improvistos en las iteraciones siguientes. No ha sido una reunión muy larga pues solo teníamos que revisar y poner por escrito lo que hasta ahora habíamos conluído y/o aprendido. 
+En esta reunión hemos dado por finalizada del todo la iteración 1, sacado fallos, sacado conclusiones y conseguido experiencia para evitar más improvistos en las iteraciones siguientes. No ha sido una reunión muy larga pues solo teníamos que revisar y poner por escrito lo que hasta ahora habíamos conluído y/o aprendido. 
 
 Queda concluido este punto a las 18:40
 
@@ -679,7 +679,7 @@ Reunión realizada de 19:00 a 19:35 del 28 de Noviembre, con una duración de 35
 
 
 #
-# **Reunión Nº8 – 05/12/2022 18:10**
+# **Reunión Nº8 – 05/12/2022 18:00**
 
 
 ## Orden del día:
@@ -687,7 +687,8 @@ Reunión realizada de 19:00 a 19:35 del 28 de Noviembre, con una duración de 35
 2. ¿Sobreescribimos los diagramas o cada diagrama de la iteración es independiente?
 3. Un archivo para cada aplicación o uno para todo. (Un vpp para cada aplicación)
 4. Pull request iteración 1
-5. Añadir un slidebar para ver mejor la wiki (https://github.com/RosaMariaFdez/test/wiki) 
+5. Añadir un slidebar para ver mejor la wiki
+6. Terminar la reunión y sacar conclusiones constructivas 
 
 
 ## Asistentes: 
@@ -725,3 +726,29 @@ Queda concluido este punto a las 18:22
 En su momento, cuando terminamos  la iteración 1, la estrucutra de ramas era distinta, con lo que hicimos un pull request erróneo, que tal vez ahora habría que cambiar, pero realmente seguimos trabajando con los diagramas de esa iteración sin ningún problema. Queda apuntado como duda a preguntar en la siguiente tutoría que hacemos.
 
 Queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/95) este punto a las 18:30   
+
+## 5. Añadir un slidebar para ver mejor la wiki
+Hemos decido añadir un detalle estético a la wiki, un slidebar sobretodo para guiarnos mejor entre reuniones.
+
+Queda [concluido](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/94) este cambio a las 18:32
+
+## 6. Terminar la reunión y sacar conclusiones constructivas 
+En esta reunión hemos resuelto dudas lógicas que han surgido durante el desarrollo de iteraciones. Ha sido de mucha utilidad, ya que hemos resuelto todos los problemas correspondientes a lo que sería la continuidad de trabajo. 
+
+Queda concluido este punto a las 18:35
+
+## Conformidad con la reunión 
+
+Reunión realizada de 18:00 a 18:35 del 5 de Diciembre, con una duración de 35 minutos, declaran estar conformes: 
+
+* Alejandro Medina Valderas 
+
+* Carlos Fernández-Aparicio Margotón 
+
+* Juan Caravantes Algaba  
+
+* Rosa María Fernández-Baíllo Callejas 
+
+* Diego Cordero Contreras 
+
+* Mohamed Essalhi Ahamyan 
