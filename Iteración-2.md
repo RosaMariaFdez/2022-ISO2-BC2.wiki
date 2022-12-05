@@ -29,12 +29,14 @@ Realizado por Diego y Alejandro
 
 # Implementación  
 Realizado por Rosa y Juan
+
 Se ha realizado la implementación del código java correspondiente.
 
 [Cerrado en Issue #62](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/62)
 
 # Pruebas  
 Realizado por Carlos y Mohamed
+
 Se han realizado pruebas de cada una de las clases generadas en la implementación.
 
 [Cerrado en Issue #63](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/63)
