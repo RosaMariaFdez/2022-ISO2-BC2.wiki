@@ -678,7 +678,7 @@ Reunión realizada de 19:00 a 19:35 del 28 de Noviembre, con una duración de 35
 * Mohamed Essalhi Ahamyan 
 
 
-# **Reunión Nº2 – 05/12/2022 20:00**
+# **Reunión Nº8 – 05/12/2022 20:00**
 
 
 ## Orden del día:
