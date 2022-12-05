@@ -678,12 +678,35 @@ Reunión realizada de 19:00 a 19:35 del 28 de Noviembre, con una duración de 35
 * Mohamed Essalhi Ahamyan 
 
 
-# **Reunión Nº8 – 05/12/2022 20:00**
+#
+# **Reunión Nº8 – 05/12/2022 18:10**
 
 
 ## Orden del día:
-1. Diagramas, uno para todos o uno por cliente otro por servidor. Iteración 5 (Medina)
+1. Diagramas, uno para todos o uno por cliente otro por servidor.
 2. Sobreescribimos los diagramas o cada diagrama de la iteración es independiente
 3. Un archivo para cada aplicación o uno para todo. (Un vpp para cada aplicación)
 4. Pull request iteración 1
 5. Añadir un slidebar para ver mejor la wiki (https://github.com/RosaMariaFdez/test/wiki) 
+
+
+## Asistentes: 
+
+* Alejandro Medina Valderas 
+
+* Carlos Fernández-Aparicio Margotón
+
+* Juan Caravantes Algaba  
+
+* Rosa María Fernández-Baíllo Callejas 
+
+* Diego Cordero Contreras 
+
+* Mohamed Essalhi Ahamyan 
+
+##1.Diagramas, uno para todos o uno por cliente otro por servidor.
+Nos hemos encontrado con una inconsistencia a la hora de realizar los diagramas, y es que algunas parejas hacían un diagrama por aplicación y otras un diagrama por aplicación y otro por servidor. Hemos resuelto este dilema en la reunión, aclarando que a partir de ahora solo se hará un diagrama por aplicación y servidor.
+
+Queda concluido este punto a las 18:12
+
+##2.
