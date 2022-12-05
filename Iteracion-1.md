@@ -8,7 +8,7 @@ Se han capturado los requisitos para la iteración e incluido en el archivo de p
 ![image](https://user-images.githubusercontent.com/115668275/205456859-942c6fd9-23f0-4078-8e14-754ea8249b7b.png)
 
 
-[Cerrado el Issue #22](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/22)
+[Cerrado en Issue #22](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/22)
 
 # Análisis  
 Realizado por Carlos y Mohamed
@@ -23,14 +23,14 @@ Se ha creado el siguiente diagrama de clases de análisis con las siguientes cla
 ![image](https://user-images.githubusercontent.com/92224831/205679010-871855e7-31b1-4690-917b-32d4ea3f69ae.png)
 
 
-[Cerrado el Issue #23](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/23) 
+[Cerrado en Issue #23](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/23) 
 
 # Diseño  
 Realizado por Diego y Alejandro
 
 Se ha implementado el diagrama de clases de diseño con las clases anteriormente mencionadas, se han definido los atributos que ha de tener cada clase, las relaciones existentes entre cada clase y los métodos que se han de implementar para alcanzar la funcionalidad deseada.
 
-[Cerrado Issue #24](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/24)
+[Cerrado en Issue #24](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/24)
 
 # Implementación  
 Realizado por Rosa y Juan
@@ -39,7 +39,7 @@ Hemos intentado generar el código a partir de los diagramas anteriores pero al 
 
 Tras un cambio en la planificación, una resolución del problema de archivos y trabajo en el fin de semana, se ha solucionado este contratiempo. Implementación completada correctamente.
 
-[Cerrado Issue #68](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/68)
+[Cerrado en Issue #68](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/68)
 
 # Pruebas  
 Realizado por Carlos y Mohamed
