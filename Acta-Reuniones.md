@@ -683,6 +683,7 @@ Reunión realizada de 19:00 a 19:35 del 28 de Noviembre, con una duración de 35
 
 ## Orden del día:
 1. Diagramas, uno para todos o uno por cliente otro por servidor. Iteración 5 (Medina)
-2. Un archivo para cada aplicación o uno para todo. (Un vpp para cada aplicación)
-3. Pull request iteración 1
-4. Añadir un slidebar para ver mejor la wiki (https://github.com/RosaMariaFdez/test/wiki) 
+2. Sobreescribimos los diagramas o cada diagrama de la iteración es independiente
+3. Un archivo para cada aplicación o uno para todo. (Un vpp para cada aplicación)
+4. Pull request iteración 1
+5. Añadir un slidebar para ver mejor la wiki (https://github.com/RosaMariaFdez/test/wiki) 
