@@ -753,11 +753,12 @@ Reunión realizada de 18:00 a 18:35 del 5 de Diciembre, con una duración de 35 
 
 * Mohamed Essalhi Ahamyan 
 
-# **Reunión Nº8 – x/12/2022 18:00**
+# **Reunión Nº9 – x/12/2022 18:00**
 
 
 ## Orden del día:
 1. Iteración 0 ¿Dónde hacemos el commit?
+2. Maven modules, faltan los parents de los modules (puede dar fallos) 
 
 
 ## Asistentes: 
