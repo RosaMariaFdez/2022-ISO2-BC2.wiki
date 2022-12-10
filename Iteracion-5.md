@@ -28,5 +28,7 @@ Se ha realizado el diseño de las ofertas y lo demás correspondiente a esta ite
 # Implementación  
 Realizado por Rosa y Juan
 
+[Cerrado en Issue #87](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/88)
+
 # Pruebas  
 Realizado por Carlos y Mohamed
