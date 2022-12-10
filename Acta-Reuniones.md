@@ -760,6 +760,10 @@ Reunión realizada de 18:00 a 18:35 del 5 de Diciembre, con una duración de 35 
 1. Iteración 0 ¿Dónde hacemos el commit?
 2. Maven modules, faltan los parents de los modules (puede dar fallos) 
 3. Donde subir los archivos de las imputaciones
+4. Comprobar las ramas
+5. Establecer un plan para unir los componentes de cara a la iteración final
+6. Plantear dudas de la iteración final y sus releases.
+7. Repasar lo visto en la reunión con Ismael.
 
 ## Asistentes: 
 
