@@ -33,12 +33,16 @@ V.1.1.0  -> Realización del RF.4
 
 V.1.2.0  -> Realización del RF.5
 
-V.1.3.0  -> Realización del RF.1 y RF.6
+V.1.3.0  -> Realización del RF.6
+
+V.1.4.0  -> Realización del RF.1
 
 #### Dueños de Pilgrimfy
 V.1.1.0  -> Realización del RF.7
 
-V.1.2.0  -> Realización del RF.1 y RF.8
+V.1.2.0  -> Realización del RF.8
+
+V.1.3.0  -> Realización del RF.1
 
 #### Servidor
 
