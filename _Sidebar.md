@@ -2,6 +2,12 @@
 
 ### [Home](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki)
 
+### [Aprendizaje](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Aprendizaje)
+
+### [Autoevaluación y Experiencias](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Autoevaluaci%C3%B3n-y-Experiencias)
+
+### [Testing](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Testing)
+
 # Reuniones 
 
 ### [Reunión Nº1](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Reuni%C3%B3n-N%C2%BA1-%E2%80%93-17-10-2022-18:30)
@@ -41,11 +47,7 @@
 
 ### [Gestión de Configuración ](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n)
 
-# Aprendizaje y Autoevaluación
 
-### [Aprendizaje](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Aprendizaje)
-
-### [Autoevaluación y Experiencias](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Autoevaluaci%C3%B3n-y-Experiencias)
 
 
 
