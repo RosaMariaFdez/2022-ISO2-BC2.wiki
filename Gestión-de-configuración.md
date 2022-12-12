@@ -44,14 +44,6 @@ V.1.2.0  -> Realización del RF.8
 
 V.1.3.0  -> Realización del RF.1
 
-#### Servidor
-
-V.1.1.0  -> Realización del RF.2
-
-V.1.2.0  -> Realización del RF.4
-
-V.1.3.0  -> Realización del RF.3, RF.5 y RF.7
-
 ### Versionado de los archivos 
 Además de las aplicaciones, los archivos y documentación que generemos llevará un versionado:
 
