@@ -44,6 +44,7 @@ V.1.2.0  -> Realización del RF.8
 
 V.1.3.0  -> Realización del RF.1
 
+Es necesario añadir, que el requisito funcional 1 en su iteración será la versión 1.3.0, pero dentro de cada aplicación se aplicará su versionado correpondiente.
 ### Versionado de los archivos 
 Además de las aplicaciones, los archivos y documentación que generemos llevará un versionado:
 
