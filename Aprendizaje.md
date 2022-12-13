@@ -109,6 +109,6 @@ Hemos eliminado la rama de desarrollo para todo el proyecto y las de iteraciones
 
 Al inicio de la iteración 1, no hacíamos commits para subir archivos al proyecto, si no que realizábamos pull request a la rama de la iteración. Hemos aprendido que solo se realizan pull request a la rama de la aplicación correspondiente cuando se termina la iteración y que las modificaciones a las ramas de iteraciones se realizan mediante commits.  
 
-
+## Aprendizaje sobre las inconsistencias
 
 
