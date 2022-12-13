@@ -111,4 +111,6 @@ Al inicio de la iteración 1, no hacíamos commits para subir archivos al proyec
 
 ## Aprendizaje sobre las inconsistencias
 
-
+AL haber estado trabajando todos de forma solapada, hemos tenido algunos problemas conel nombre del versionado de los archivos, sobretodo de los .vpp. Esto es algo lógico, porque al hacer todas las iteraciones de una forma ágil y rápida, nombrábamos a nuestro archivo de formas distintas, y hacíamos el pull request sin darnos cuenta de que no estaba estandarizado nada más que la versión. Un ejemplo es por ejemplo en la iteración tres teníamos iteración3 v1.1.0.vpp, mientras que en la iteración 4 teníamos Peregrinos v1.1.0.vpp. Para solucionar esto hicimos el [apartado de la wiki](
+![image](https://user-images.githubusercontent.com/92685068/207299821-a78b7b1e-f54e-4467-94b0-7fe45ec7ad41.png)
+) que estandariza el nombre que poner a cada archivo por iteración.
