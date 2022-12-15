@@ -43,6 +43,10 @@
 
 ### [Iteración 5](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Iteracion-5)
 
+# Releases 
+
+### [Release Alfa](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Releases#release-alfa)
+
 # Configuraciones 
 
 ### [Gestión de Calidad](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Gesti%C3%B3n-de-Calidad)
