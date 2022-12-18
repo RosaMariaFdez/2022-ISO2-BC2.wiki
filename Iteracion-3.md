@@ -38,5 +38,6 @@ Realizado por Carlos y Mohamed
 
 
 # Pruebas  
-Realizado por Diego y Alejandro
+Se han creado las clases test correspondientts y generado la documentación al respecto mediante Maven.
+Realizado por Diego y Alejandro. [cerrado en el issue 79](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/79)
 
