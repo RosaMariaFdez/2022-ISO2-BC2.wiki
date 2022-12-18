@@ -20,15 +20,16 @@ Hemos realizado el diagrama de análisis correspondiente a esta iteración
 [Cerrado en Issue #81](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/81)
 
 # Diseño  
-Realizado por Diego y Alejandro
-
 Se ha realizado el diseño de las ofertas y lo demás correspondiente a esta iteración.
 ![diseño rf 5](https://user-images.githubusercontent.com/72565739/205464023-ccd5a971-2ddf-4cb5-9438-893c304f0178.PNG)
+
+Realizado por Diego y Alejandro, [cerrado en el issue 82](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/82)
 
 
 [Cerrado en Issue #81](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/82)
 # Implementación   
-Realizado por Diego y Alejandro
+Se ha auto generado el código correspondiente desde el diseño del arvchivo vpp correspondiente
+Realizado por Diego y Alejandro, [cerrado en el issue ](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/83)
 
 # Pruebas  
 Realizado por Rosa y Juan
