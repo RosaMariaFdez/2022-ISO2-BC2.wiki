@@ -32,6 +32,6 @@ Realizado por Rosa y Juan
 
 # Pruebas  
 Realizado por Carlos y Mohamed.  
-Se han realizado pruebas de cada una de las clases generadas en la implementación.
+Se han realizado pruebas de cada una de las clases generadas en la implementación. Se ha generado un informe de pruebas con las herramientas Maven.
 
 [Cerrado en Issue #89](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/89)
