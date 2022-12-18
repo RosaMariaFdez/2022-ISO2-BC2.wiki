@@ -27,5 +27,6 @@ Se ha realizado el siguiente diagrama de diseño a partir del análisis.
 Realizado por Rosa y Juan.  
 
 # Pruebas
-Creadas las clases test correspondientes sin ningún problema añadido
-Realizado por Diego y Alejandro.  
+Creadas las clases test correspondientes sin ningún problema añadido.
+
+Realizado por Diego y Alejandro, cerrado en el [issue 109](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/109)
