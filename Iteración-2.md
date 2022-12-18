@@ -27,7 +27,7 @@ Se ha creado el siguiente diagrama de clases de análisis con las siguientes cla
 Se ha realizado un diagrama de clases para el cometido:
 ![image](https://user-images.githubusercontent.com/92685068/208316018-0e6fbd9b-024b-4bf9-9e9e-5135e5caaa20.png)
 
-Realizado por Diego y Alejandro, [cerrado en el [issue 61](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/61)
+Realizado por Diego y Alejandro, [cerrado en el issue 61](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/61)
 
 
 # Implementación  
