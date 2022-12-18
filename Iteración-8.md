@@ -27,5 +27,5 @@ Se ha realizado el siguiente diagrama de diseño a partir del análisis.
 Realizado por Rosa y Juan.  
 
 # Pruebas
-Creadas las calses test correspondientes sin ningún problema añadido
+Creadas las clases test correspondientes sin ningún problema añadido
 Realizado por Diego y Alejandro.  
