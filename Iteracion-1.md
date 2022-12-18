@@ -28,7 +28,9 @@ Se ha creado el siguiente diagrama de clases de análisis con las siguientes cla
 # Diseño  
 Realizado por Diego y Alejandro
 
-Se ha implementado el diagrama de clases de diseño con las clases anteriormente mencionadas, se han definido los atributos que ha de tener cada clase, las relaciones existentes entre cada clase y los métodos que se han de implementar para alcanzar la funcionalidad deseada.
+Se ha implementado el diagrama de clases de diseño con las clases anteriormente mencionadas, se han definido los atributos que ha de tener cada clase, las relaciones existentes entre cada clase y los métodos que se han de implementar para alcanzar la funcionalidad deseada. Ha resultado en el siguiente diagrama:
+![image](https://user-images.githubusercontent.com/92685068/208316257-680f2185-3c9d-40c6-a2dc-c7a5d0996beb.png)
+
 
 [Cerrado en Issue #24](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/24)
 
