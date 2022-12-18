@@ -12,6 +12,14 @@ Rfx, demostrado en el diagrama vpp x.x
 
 ## Carlos
 
+En este laboratorio me ha hecho aprender que nunca sabes nada hasta que te pones a ello. Desde mi punto de vista inexperto, pensaba que la organización del trabajo era muy sencilla, asignar tareas y poca cosa más. Después de haber hecho este trabajo me fui dando cuenta de que no era tan sencillo como pensaba, por la propia organización del trabajo, la división de este, los problemas que solucionas generando otros nuevos, un constante sentimiento de tener que acabar algo y la duda de si lo estábamos haciendo bien o no.
+
+Algo muy interesante que he podio aprender en este trabajo es que depende mucho del equipo que te toque, ya que grupos de otros años me dijeron que fue una experiencia muy mala por sus compañeros, mientras que en mi caso no ha existido ningún problema, ya que nos organizamos bien desde minuto 1.
+Desde mi punto de vista, si el trabajo hubiera tenido un itinerario mucho más claro, muchos de los problemas que surgieron en un momento, no habrían existido y no hubiéramos perdido tanto tiempo en los problemas que nos surgieron.
+
+Si tuviera que puntuar al trabajo en equipo y al equipo en si nos pondría un 9, porque el ambiente de trabajo y la organización dentro de nuestros limites ha sido muy buena, pero personalmente me pondría un 7, ya que han existido momentos del trabajo que me he sentido que he hecho menos de lo que debería.
+
+
 
 ## Juan
 
