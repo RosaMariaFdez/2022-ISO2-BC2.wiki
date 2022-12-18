@@ -10,6 +10,7 @@ Se ha realizado el siguiente diagrama de análisis. Con las siguientes clases:
 * Realizar promociones por buena valoración, para promocionar los negocios por las valoraciones dadas por los peregrinos.
 * Realizar promociones por más visitados, para promocionar los negocios más visitados. 
 * Negocios, datos de los negocios. 
+
 ![image](https://user-images.githubusercontent.com/92224831/208293286-94f385ce-ba0d-4650-860b-1be5c7ec3ffc.png)
 
 [Cerrado en Issue #107](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/107)
