@@ -29,7 +29,7 @@ Realizado por Diego y Alejandro, [cerrado en el issue 82](https://github.com/Ros
 [Cerrado en Issue #81](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/82)
 # Implementación   
 Se ha auto generado el código correspondiente desde el diseño del arvchivo vpp correspondiente
-Realizado por Diego y Alejandro, [cerrado en el issue ](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/83)
+Realizado por Diego y Alejandro, [cerrado en el Issue #83](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/83)
 
 # Pruebas  
 Realizado por Rosa y Juan
