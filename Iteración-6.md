@@ -7,7 +7,7 @@ Realizado por Rosa y Juan.
 Hemos realizado el siguiente diagrama de análisis:
 ![image](https://user-images.githubusercontent.com/92685068/208315643-734cb372-97f4-4c61-8246-2c885b79e1b8.png)
 
-Realizado por Diego y Alejandro. Cerrado en el [issue 97](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/97)
+Realizado por Diego y Alejandro.  [Cerrado en el Issue #97](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/97)
 
 # Diseño
 Realizado por Rosa y Juan.  
