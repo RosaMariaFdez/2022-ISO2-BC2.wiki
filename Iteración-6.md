@@ -14,7 +14,7 @@ Realización de la implementación de todas las aplicaciones en Java. Con dos cl
 [Cerrado en Issue #99](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/99)
 
 # Pruebas
-Realización del testing de las aplicaciones implementadas anteriormente. Se ha generado un informe de pruebas con la herramienta de Maven.  
+Realización del testing de las aplicaciones implementadas anteriormente. Se ha generado un informe de pruebas con las herramientas Maven.  
 
 [Cerrado en Issue #100](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/100)
 
