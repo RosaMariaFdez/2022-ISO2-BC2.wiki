@@ -26,7 +26,7 @@
 
 ### [Reunión Nº8](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Reuni%C3%B3n-N%C2%BA8-%E2%80%93-05-12-2022-18:00)
 
-### [Reunión Nº9](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Reuni%C3%B3n-N%C2%BA9-%E2%80%93-17-10-2022-18:45)
+### [Reunión Nº9](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Reuni%C3%B3n-N%C2%BA9-%E2%80%93-12-12-2022-18:45)
 
 
 # Iteraciones 
