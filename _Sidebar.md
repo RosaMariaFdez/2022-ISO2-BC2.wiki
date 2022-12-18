@@ -43,6 +43,12 @@
 
 ### [Iteración 5](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Iteracion-5)
 
+### [Iteración 6](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Iteraci%C3%B3n-6)
+
+### [Iteración 7](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Iteraci%C3%B3n-7)
+
+### [Iteración 8](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Iteraci%C3%B3n-8)
+
 # Releases 
 
 ### [Release Alfa](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Releases#release-alfa)
