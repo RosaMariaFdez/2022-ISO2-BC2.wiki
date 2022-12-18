@@ -32,3 +32,5 @@ Realizado por Rosa y Juan
 
 # Pruebas  
 Realizado por Carlos y Mohamed
+
+[Cerrado en Issue #89](https://github.com/RosaMariaFdez/2022-ISO2-BC2/issues/89)
