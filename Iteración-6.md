@@ -1,13 +1,13 @@
 Realización de la iteración 6 correspondiente al caso de uso 1, "Login". Para el inicio de sesión de las aplicaciones Peregrino, DueñoDeNegocio y DueñoPilgrimfy.
 
 # Requisitos
-Realizado por Rosa y Juan  
+Realizado por Rosa y Juan.  
 
 # Análisis
-Realizado por Diego y Alejandro  
+Realizado por Diego y Alejandro.  
 
 # Diseño
-Realizado por Rosa y Juan  
+Realizado por Rosa y Juan.  
 
 
 # Implementación
