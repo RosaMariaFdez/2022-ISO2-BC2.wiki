@@ -9,6 +9,9 @@ Se han establecido los siguientes requisitos para este caso de uso.
 Realizado por Rosa y Juan.  
 
 # Diseño
+![image](https://user-images.githubusercontent.com/92685068/208315441-8c6007ee-2071-42fb-afec-b082a7dd5074.png)
+Hemos añadido los sigueintes métodos.
+
 Realizado por Diego y Alejandro.  
 
 # Implementación
