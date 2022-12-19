@@ -117,7 +117,7 @@ Al haber estado trabajando todos de forma solapada, hemos tenido algunos problem
 
 El último día en clase vimos cómo el profesor explicaba comparando los trabajos de varios grupos la "reutilizabilidad" de las diferentes partes. Hemos visto que nuestro proyecto carece del empaquetado deseable de Dominio, Persistencia y Presentación, y además sería necesario empaquetar de manera distinguible cada componente por iteración y parte en la que está implicado para evitar que se duplique a lo largo del desarrollo. 
 
-Hemos subsanado este problema teniendo una trazabilidad y un control de versiones que nos hemos inventado e intentado explicar en **este apartado(INSERTAR LINK)** con lo que mantenemos un orden en el que nos podemos entender. 
+Hemos subsanado este problema teniendo una trazabilidad y un control de versiones que nos hemos inventado e intentado explicar en [este apartado](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Trazabilidad) con lo que mantenemos un orden en el que nos podemos entender. 
 
 Hemos visto y entendido gracias a esta clase y a una tutoría unos días antes cómo debería hacerse y por qué, ya que de lo contrario sería un caos y nadie se entendería, a parte de la pérdida de tiempo buscando la versión correcta de cada componente y eliminando duplicidades y dependencias.
 
