@@ -1,1 +1,5 @@
-a
+Demostraremos la trazabilidad de los requisitos 
+
+| Requisito | Caso de Uso | Iteración | Aplicaciones | Diagrama .VPP | Implementación | Testing |
+| :---: | :---: |  :---: |  :---: |  :---: |  :---: | :---: |
+| RF. 1 | CdU 1 | It 6 | [Dueño-Pilgrimfy](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/Aplicaci%C3%B3n--Due%C3%B1o-Pilgrimfy) [Dueño-de-Negocio](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/Aplicaci%C3%B3n-Due%C3%B1o-de-Negocio) [Peregrino](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/Aplicaci%C3%B3n-Peregrino) | [General] (https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/It6-Desarollo/General%20v.1.3.0.vpp) | [Implementacion](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/It6-Desarollo/General%20V.1.3.0/src/main/java/BC02/General) | [Testing](https://github.com/RosaMariaFdez/2022-ISO2-BC2/tree/It6-testing/General%20V.1.3.0)
