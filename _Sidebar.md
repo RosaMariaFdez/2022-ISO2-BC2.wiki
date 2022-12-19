@@ -4,6 +4,8 @@
 
 ### [Aprendizaje](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Aprendizaje)
 
+### [Trazabilidad](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Trazabilidad)
+
 ### [Autoevaluación y Experiencias](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Autoevaluaci%C3%B3n-y-Experiencias)
 
 ### [Testing](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Testing)
