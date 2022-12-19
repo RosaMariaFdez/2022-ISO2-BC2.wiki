@@ -111,4 +111,13 @@ Al inicio de la iteración 1, no hacíamos commits para subir archivos al proyec
 
 ## Aprendizaje sobre las inconsistencias
 
-AL haber estado trabajando todos de forma solapada, hemos tenido algunos problemas conel nombre del versionado de los archivos, sobretodo de los .vpp. Esto es algo lógico, porque al hacer todas las iteraciones de una forma ágil y rápida, nombrábamos a nuestro archivo de formas distintas, y hacíamos el pull request sin darnos cuenta de que no estaba estandarizado nada más que la versión. Un ejemplo es por ejemplo en la iteración tres teníamos iteración3 v1.1.0.vpp, mientras que en la iteración 4 teníamos Peregrinos v1.1.0.vpp. Para solucionar esto hicimos el [apartado de la wiki](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n#gesti%C3%B3n-de-versiones) que estandariza el nombre que poner a cada archivo por iteración.
+Al haber estado trabajando todos de forma solapada, hemos tenido algunos problemas conel nombre del versionado de los archivos, sobretodo de los .vpp. Esto es algo lógico, porque al hacer todas las iteraciones de una forma ágil y rápida, nombrábamos a nuestro archivo de formas distintas, y hacíamos el pull request sin darnos cuenta de que no estaba estandarizado nada más que la versión. Un ejemplo es por ejemplo en la iteración tres teníamos iteración3 v1.1.0.vpp, mientras que en la iteración 4 teníamos Peregrinos v1.1.0.vpp. Para solucionar esto hicimos el [apartado de la wiki](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n#gesti%C3%B3n-de-versiones) que estandariza el nombre que poner a cada archivo por iteración.
+
+## Aprendizaje respecto al correcto empaquetado de componentes
+
+El último día en clase vimos cómo el profesor explicaba comparando los trabajos de varios grupos la "reutilizabilidad" de las diferentes partes. Hemos visto que nuestro proyecto carece del empaquetado deseable de Dominio, Persistencia y Presentación, y además sería necesario empaquetar de manera distinguible cada componente por iteración y parte en la que está implicado para evitar que se duplique a lo largo del desarrollo. 
+
+Hemos subsanado este problema teniendo una trazabilidad y un control de versiones que nos hemos inventado e intentado explicar en **este apartado(INSERTAR LINK)** con lo que mantenemos un orden en el que nos podemos entender. 
+
+Hemos visto y entendido gracias a esta clase y a una tutoría unos días antes cómo debería hacerse y por qué, ya que de lo contrario sería un caos y nadie se entendería, a parte de la pérdida de tiempo buscando la versión correcta de cada componente y eliminando duplicidades y dependencias.
+
