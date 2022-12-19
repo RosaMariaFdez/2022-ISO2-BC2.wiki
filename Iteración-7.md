@@ -16,6 +16,7 @@ Realizado por Diego y Alejandro, cerrado en el [issue 103](https://github.com/Ro
 
 # Implementación
 Realizado por Diego y Alejandro.  
+HEmos auto generado el código a partir de los diagramas de diseño del vpp correspondiente.
 
 # Pruebas
 Realizado por Rosa y Juan.  
