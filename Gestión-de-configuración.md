@@ -1,4 +1,3 @@
-# GESTIÓN DE LA CONFIGURACIÓN
 - Gestión de Cambios
 - Gestión de Versiones
 - Proceso de Almacenamiento de Incrementos y Versionado
