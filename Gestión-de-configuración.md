@@ -22,29 +22,36 @@ Cada aplicación llevará un versionado que dependerá de los requisitos impleme
 Nota: La versión inicial del patch será la 1.
 
 #### Dueños de negocios
-V.1.1.0  -> Realización del RF.2
+DuenoNegocio V.1.1.0  -> Realización del RF.2
 
-V.1.2.0  -> Realización del RF.3
+DuenoNegocio V.1.2.0  -> Realización del RF.3
 
-V.1.3.0  -> Realización del RF.1
+General V.1.3.0  -> Realización del RF.1
+
+DuenoNegocio V.1.4.0  -> Integración de los componentes.
 
 #### Peregrinos
-V.1.1.0  -> Realización del RF.4
+Peregrinos V.1.1.0  -> Realización del RF.4
 
-V.1.2.0  -> Realización del RF.5
+Peregrinos V.1.2.0  -> Realización del RF.5
 
-V.1.3.0  -> Realización del RF.6
+Peregrinos V.1.3.0  -> Realización del RF.6
 
-V.1.4.0  -> Realización del RF.1
+General V.1.4.0  -> Realización del RF.1
+
+Peregrinos V.1.5.0  -> Integración de los componentes.
 
 #### Dueños de Pilgrimfy
-V.1.1.0  -> Realización del RF.7
+DueñoDePilgrimfy V.1.1.0  -> Realización del RF.7
 
-V.1.2.0  -> Realización del RF.8
+DueñoDePilgrimfy V.1.2.0  -> Realización del RF.8
 
-V.1.3.0  -> Realización del RF.1
+General V.1.3.0  -> Realización del RF.1
 
-Es necesario añadir, que el requisito funcional 1 en su iteración será la versión 1.3.0, pero dentro de cada aplicación se aplicará su versionado correpondiente.
+DueñoDePilgrimfy V.1.4.0  -> Integración de los componentes.
+
+Es necesario añadir, que el requisito funcional 1 en su iteración será la versión General 1.X.0, ya que para todos los casos se reutilizan los mismos diagramas y la misma implementación para todas las aplicaciones.
+
 ### Versionado de los archivos 
 Además de las aplicaciones, los archivos y documentación que generemos llevará un versionado:
 
@@ -86,28 +93,23 @@ Para el almacenamiento y el control de versiones de las aplicaciones utilizaremo
 ## RAMIFICACIÓN
 Se crearán las siguientes ramas: 
 - Ramas de desarrollo
-    - Rama principal de desarrollo. Se creará con el formato "itX".
+    - Rama principal de desarrollo. Se creará con el formato "itX-Desarrollo".
     - Una rama para cada testing de una iteración. Se creará con el formato "itX-testing".
-- Ramas de release
-    - Una rama para cada fase del plan de liberalización. Se creará con el formato “Release <NombreFase>”.
-        - Release Alfa
-        - Release Beta
-        - Release Final
+
 - Ramas de Aplicaciones:
     - Una rama por cada aplicación:
         - Aplicación-Peregrino
-        - Aplicación-DueñoNegocio
-        - Aplicación-DueñoPilgrimfy
-- Rama Hotfix: Corrección de los defectos graves encontrados en producción 
+        - Aplicación-Dueño-de-Negocio
+        - Aplicación-Dueño-Pilgrimfy
 
 ## PROCESO DE CONSTRUCCIÓN DEL SISTEMA
 Utilizaremos Maven para la construcción del sistema ejecutable al completo a partir de los distintos componentes generados. Gracias a Maven, podremos integrar estos componentes con la mínima recompilación.
 
 
 ## PLAN DE LIBERALIZACIÓN 
-El proyecto tendrá un plan de liberalización que constará de tres fases: 
+Realizaremos la liberalización de las aplicaciones gracias a la opción que nos ofrece github para crear nuevas releases. El proyecto tendrá un plan de liberalización que constará de tres fases: 
 
-* Versión Alfa: Publicada tras alcanzar el producto mínimo vital tras acabar la fase de construcción, el día 13/12.
-* Versión Beta: Publicada tras analizar y corregir los errores de la versión beta durante la fase de transición, el día 14/12. Los usuarios nos podrán 
-  seguir dando feedback sobre errores.
-* Versión Final: Publicada al acabar la fase de transición donde todos los errores tomados hasta el momento serán arreglados. Lanzada el día 16/12.
+* Release_Alfa_<NombreAplicacion>: Publicada tras alcanzar el producto mínimo vital tras acabar la fase de construcción, el día 13/12.
+* Release_Beta_Aplicación_<NombreAplicacion>: Publicada tras analizar y corregir los errores de la versión beta durante la fase de transición, el día 14/12. Los usuarios nos podrán seguir dando feedback sobre errores.
+* Release_Final_Aplicación_<NombreAplicacion>: Publicada al acabar la fase de transición donde todos los errores tomados hasta el momento serán arreglados. Lanzada 
+  el día 16/12.
