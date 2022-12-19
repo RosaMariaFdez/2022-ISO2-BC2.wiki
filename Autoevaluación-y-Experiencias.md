@@ -1,7 +1,12 @@
 # Como grupo
 
-Trazabilidad de los requisitos
-Rfx, demostrado en el diagrama vpp x.x
+Trazabilidad de los requisitos Rfx, demostrado en el diagrama vpp x.x
+
+Como grupo nos podríamos definir con una sola palabra: colaboración. Siempre que ha habido algún problema estábamos hombro con hombro para solucionarlo, tal vez eso sea lo mejor que hemos sacado del trabajo, pues consideramos que es uno de los aspectos más importantes de esta práctica. Evidentemente no ha sido todo un camino de Rosas, hemos tenido nuestras diferencias y altibajos, incluso momentos de alta tensión en los que llegamos a laas famosas "Crisis" que nos describía Ismael. Pero lo importante de todo esto es que gracias a la comunicación, confianza y la amistad hemos sido capaces de superarlas poniéndonos de acuerdo y llegando a nuevas fronteras dentro del trabajo que en el momento parecían inalcanzables.
+
+Es cierto que podemos haber flaqueado en otros aspectos del trabajo como los artefactos de las distintas fases del UDP, pues al principio no entendimos muy bien el tema de los paquetes y la trazabilidad, por lo que el seguimiento al principio del trabajo flaquea un poco más; perosobretodo el apartado en el que más hemos flaqueado, es  en entender el git, si nos vamos al apartado de [network](https://github.com/RosaMariaFdez/2022-ISO2-BC2/network), s epuede ver que al principio hacíamos pull request para todo y solo teníamos una rama, pero poco a poco hemos ido aprendiendo en qué situaciones se debe hacer un pull request (Al terminar una iteración o al finalziar un rama como la de testing) y el uso verdadero de las ramas, así por ejemplo podemos verq ue al riempo creamos una rama por cada plicación a desarrollar. 
+
+En resumen podemos concluir que lo que más destacamos del trabajo en grupo es el desarrollo que hemos tenido como tal y todo lo que hemos ido aprendiendo por el camino y que se refleja en nuestros [insigths](https://github.com/RosaMariaFdez/2022-ISO2-BC2/pulse), con lo que no tenemos un trabajo perfecto, pero tenemos el conocimiento necesario para empezar el siguiente y desarrlloarlo de la mejor manera. Como equipo nos ponemos un 8,5 sobre 10
 
 # Individual
 ## Diego
