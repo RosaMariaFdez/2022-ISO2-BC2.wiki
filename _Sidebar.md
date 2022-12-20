@@ -56,6 +56,8 @@
 # Releases 
 
 ### [Release Alfa](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Releases#release-alfa)
+### [Release Beta](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Release-Beta)
+### [Release Final](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Release-Final)
 
 # Configuraciones 
 
