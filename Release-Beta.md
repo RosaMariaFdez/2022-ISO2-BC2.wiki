@@ -1,4 +1,4 @@
-#Release Beta
+# Release Beta
 
 Hemos lanzado la última pre release de las tres aplicaciones siguientes:
 * [Aplicación peregrino](https://github.com/RosaMariaFdez/2022-ISO2-BC2/releases/tag/Release_Beta_Aplicaci%C3%B3n_Peregrino)
