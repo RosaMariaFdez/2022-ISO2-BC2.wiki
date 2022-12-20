@@ -24,7 +24,7 @@ En este laboratorio me ha hecho aprender que nunca sabes nada hasta que te pones
 Algo muy interesante que he podido aprender en este trabajo es que depende mucho del equipo que te toque, ya que grupos de otros años me dijeron que fue una experiencia muy mala por sus compañeros, mientras que en mi caso no ha existido ningún problema, ya que nos organizamos bien desde minuto 1.
 Desde mi punto de vista, si el trabajo hubiera tenido un itinerario mucho más claro, muchos de los problemas que surgieron en un momento, no habrían existido y no hubiéramos perdido tanto tiempo en los problemas que nos surgieron.
 
-Si tuviera que puntuar al trabajo en equipo y al equipo en si nos pondría un 9, porque el ambiente de trabajo y la organización dentro de nuestros limites ha sido muy buena, pero personalmente me pondría un 7, ya que han existido momentos del trabajo que me he sentido que he hecho menos de lo que debería.
+Si tuviera que puntuar al trabajo en equipo y al equipo en si nos pondría un 9, porque el ambiente de trabajo y la organización dentro de nuestros limites ha sido muy buena, pero personalmente me pondría un 7, ya que ha habido momentos del trabajo en los que he sentido que he hecho menos de lo que debería.
 
 
 
