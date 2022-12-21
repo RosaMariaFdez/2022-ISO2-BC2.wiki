@@ -65,6 +65,8 @@
 
 ### [Gestión de Configuración ](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n)
 
+### [Informe de mantenimiento](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Mantenimiento)
+
 
 
 
