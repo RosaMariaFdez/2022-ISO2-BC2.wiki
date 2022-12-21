@@ -32,6 +32,36 @@ Si tuviera que puntuar al trabajo en equipo y al equipo en si nos pondría un 9,
 
 
 ## Alejandro
+Personalmente pienso que ha sido la asignatura en la que más he aprendido de toda la carrera y en la que menos he estudiado.
+Uno no aprende a hacer las cosas hasta que las hace. Por mucho que te cuenten o te manden a estudiar procesos de
+negocios empresariales no sabrás realmente a lo que te enfrentas hasta que te manches las manos.
+
+En cuanto a la planificación, uno se puede hacer una idea de que en empresas grandes que realizan proyectos enormes ha de
+existir una planificación y que todos han de trabajar en tareas pequeñas para lograr un objetivo común. Pero no me imaginaba
+como eso podía suceder. Además no solo aprendes a planificar un proyecto, sino también a programar. En el momento que eres
+consciente que tienes que desarrollar algo que ha de ser mantenible o incluso reutilizable tu cabeza cambia de "chip" y
+empiezas a ver los proyectos de una manera, que hasta ahora, ni nos imaginábamos.
+
+Como no mencionar GitHub, esa obra maestra que si supiéramos usar desde 1º de carrera nos hubiera ahorrado un montón de 
+dolores de cabeza. De ahora en adelante de ha convertido en una parte más de mi como estudiante y como (espero) futuro
+ingeniero.
+
+Al principio fue difícil ya que usas herramientas nuevas y una forma de trabajar de la que habías oído hablar pero que nunca
+habías puesto en práctica. Muchas cosas las hacías a ciegas y surgían situaciones muy diversas como por ejemplo:
+	
+	- "¿Pero esto lo junto todo en un archivo o lo separo en dos?"
+	- " Esto, ¿dónde lo subo? ¿Hago una rama para eso? Ah no, que yo no puedo hacer ramas.
+	- "Tranquilos chicos, termino los requisitos y hago el merge pull request a la rama main"
+
+Una pena que este laboratorio se acabe aquí, ya que con los conocimientos que tenemos a día de hoy la forma de 
+trabajar hubiera sido muy diferente. Pero no hay otra forma de aprender lo que se imparte en esta asignatura, fallando
+y aprendiendo de los errores. 
+
+En cuanto al equipo no hay nada que decir, un ambiente de trabajo maravilloso, nadie era más que nadie y todas las 
+decisiones se consultaban en junta. 
+No me gustaría hablar de nota numérica, yo a mi grupo le daría un: "Ojalá me encuentre un grupo así fuera de la escuela" 
+y a mi un: "Ahora lo haría mejor"
+
 
 ## Mohamed
 Durante este laboratorio, he ido aprendiendo a proyectar hacia el futuro, como bien dice Ismael, ya que es una de las cualidades que se le exige a un Ingeniero. Es decir, aprender y darse cuenta de la importancia de que si la planificación y metodología con la que se parte es correcta, es mucho más simple realizar un proyecto. Además, ya que no teníamos ninguna referencia, nos hemos topado con problemas que antes no teníamos, ya que en otros trabajos siempre se nos han dado unas pautas o fechas de entrega que nos iban marcando el guion y que aquí sin embargo, debíamos poner de acuerdo entre nosotros.  
