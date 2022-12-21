@@ -27,8 +27,16 @@ Mejora del software ya implementado con el objetivo de conseguir una mayor calid
 
 ## Integración
 
+Este tipo de pruebas serán realizadas cuando cualquier tipo de cambio sea realizado en el software. Ya sea para implementación de nuevas funcionalidades, eliminación de bugs, etc... Todo esto para comprobar que el software no ha quedado inutilizado y todo funciona.
+
 ## Aceptación
+
+Una vez realizadas las pruebas de aceptación y se hayan hecho los cambios necesarios. Se probará la aplicación junto con el usuario, para comprobar y corroborar que los cambios realizados son los necesarios para poder satisfacer las necesidades del usuario. 
 
 ## Regresión
 
+Estas pruebas serán realizadas para comprobar que pasan los mismos tests que pasó la prueba original. Para asegurar que, aparte de las nuevas funcionalidades y/o componentes modificados, los no alterados siguen funcionando correctamente.
+
 # Documentación del Sistema
+
+La documentación del sistema deberá de reescribirse y modificarse cada vez que se realice el mantenimiento de la aplicación, para adecuarse a los cambios realizados. Así como la documentación en general, también habrá que cambiar el manual de usuario para que las nuevas funcionalidades y/o ajustes sean comprendidos correctamente.
