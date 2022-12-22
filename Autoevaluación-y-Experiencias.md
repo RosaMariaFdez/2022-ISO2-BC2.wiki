@@ -16,6 +16,15 @@ Hablando de notas ya más en concreto, tal vez no sea la persona que más haya h
 
 ## Rosa María
 
+Este laboratorio me hizo ilusión y me asustó un poco durante la primera semana, ya que la idea de hacer una simulación sobre cómo se trabaja de verdad de ingenieros informáticos no es algo que hayamos hecho antes y es verdaderamente útil. Además, el hecho de hacerlo con compañeros que considero amigos suponía una ventaja muy grande respecto a hacerlo con gente aleatoria: hay amistad y confianza para tener mejor comunicación. Así pues, nos pusimos a trabajar, un poco perdidos al principio, pero gracias a buenos consejos de un amigo y preguntas al profesor nos fuimos encontrando poco a poco.
+
+Por algún motivo me eligieron de "líder", lo cual me plantea problemas porque no me gusta tener que andar detrás de la gente y soy un poco perfeccionista a la hora de hacer estrategias de cómo debemos hacer las cosas, a parte de problemas de estrés y agobios, pero bueno estando con amigos sabía que iba a ser todo cooperación y entendimientos :D. Tuvimos alguna pequeña crisis respecto a cómo hacer las cosas y gracias a la comunicación que ya he dicho lo resolvimos de la mejor manera posible; también mientras escribo esto a final de entrega estamos con otra pequeña crisis (culpa mia) de agobio y retrasos porque la parte de mi duo no llega a tiempo, repito, culpa mia y de nadie más, yo me he organizado mal y he dejado que mis problemas invadan mi "trabajo y rendimiento". 
+
+Hablo de esto en la autoevaluación porque para mi es lo que más valor saco de este trabajo, la experiencia del trabajo de ingeniera informática en términos de trabajo y problemas de equipo, las "discusiones", los desentendimientos, la ayuda de los compañeros, el superar las situaciones de agobio mejor o peor, etc. No soy una persona que le guste mucho lidiar con problemas socialmente y el hecho de que los compañeros de trabajo sean amigos me da miedo en parte por posibles discusiones o problemas que surjan, pero con este trabajo he visto que estos problemas debo poder lidiar con ellos porque al final todos somos personas, con nuestras preferencias, problemas y personalidades, y enfrentarme a esto me ha enseñado mucho.
+
+Por otro lado, el contenido del laboratorio me ha gustado mucho ya que si llega la hora de trabajar como ingeniera software sabré un poco mejor a qué me enfrento y cómo funciona el trabajo, con lo cual me da un poco menos de miedo y me anima a querer darle una oportunidad.
+
+Finalmente, respecto a mi evaluación me llevo lo que he aprendido y les pido disculpas a mis amigos por no haber estado a la altura, por no haber hecho más y por poder hacer todo lo que me correspondía en esta última semana. Sé que podía y debería haber hecho más y no lo he hecho, por eso mi nota final me pondría un 6 y un "tengo que ser mejor". Ojalá trabajar con un grupo al menos la mitad de bueno que vosotros en el futuro ^^ 
 
 ## Carlos
 
