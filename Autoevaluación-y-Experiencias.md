@@ -39,6 +39,14 @@ Si tuviera que puntuar al trabajo en equipo y al equipo en si nos pondría un 9,
 
 ## Juan
 
+La experiencia de trabajo no ha sido muy buena hasta la mitad del trabajo, la indecisión y no ponerse de acuerdo en ciertos aspectos hizo que el trabajo no me gustase al principio. Cuando empezamos a ver el porqué de cada cosa empezó a llamarme más y poco a poco me llamó un poco más la atención. Personalmente no me gusta la asignatura ya que no es a lo que me quiero dedicar y no es lo que más me apasiona, pero no puedo quitar que es una asignatura útil.
+
+Te enseña a trabajar en equipo; a entender que lo que tú hagas repercute en tus compañeros y en el proyecto, sea para bien o para mal. El hecho de que ya tuviera conocimientos en github, así como otras herramientas que ayudan a tratar las ramas y los cambios hechos en un proyecto hizo que no se me hiciera más tedioso el proceso de aprender otras tecnologías más en profundidad.
+
+En general, he aprendido a manejar mejor un proyecto. Antes no tenía estos conocimientos y, aunque tenía los conocimientos necesarios para poder llevarlo de la mejor manera posible, es verdad que ahora los problemas y fallos que tenía no los repetiría.
+
+Como equipo nos daría un 8/9, nos hemos equivocado en ciertas decisiones pero hemos conseguido salir adelante como equipo, eso es lo importante.
+Individualmente me daría un 6/7.
 
 ## Alejandro
 Personalmente pienso que ha sido la asignatura en la que más he aprendido de toda la carrera y en la que menos he estudiado.
