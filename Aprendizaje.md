@@ -97,13 +97,11 @@ Hemos cometido errores en la planificación de la creación de ramas. Inicialmen
 * Una rama hotfix.
 * Una rama para cada release. 
 
-Hemos eliminado la rama de desarrollo para todo el proyecto y las de iteraciones. Finalmente hemos aprendido que la rama de desarrollo es donde se desarrolla el proyecto por cada iteración y donde se realizarán los commits. Por tanto finalmente las ramas quedan así:
+Hemos eliminado la rama de desarrollo para todo el proyecto y las de iteraciones. Las releases se realizaran con la herramienta de github, lo que nos generará tags. Finalmente hemos aprendido que la rama de desarrollo es donde se desarrolla el proyecto por cada iteración y donde se realizarán los commits. Por tanto finalmente las ramas quedan así:
 
 * Una rama de desarrollo por cada iteración.
 * Una rama por iteración para el testing.
 * Una rama por aplicación.
-* Una rama hotfix.
-* Una rama para cada release. 
 
 ## Aprendizaje de pull request
 
@@ -111,7 +109,9 @@ Al inicio de la iteración 1, no hacíamos commits para subir archivos al proyec
 
 ## Aprendizaje sobre las inconsistencias
 
-Al haber estado trabajando todos de forma solapada, hemos tenido algunos problemas conel nombre del versionado de los archivos, sobretodo de los .vpp. Esto es algo lógico, porque al hacer todas las iteraciones de una forma ágil y rápida, nombrábamos a nuestro archivo de formas distintas, y hacíamos el pull request sin darnos cuenta de que no estaba estandarizado nada más que la versión. Un ejemplo es por ejemplo en la iteración tres teníamos iteración3 v1.1.0.vpp, mientras que en la iteración 4 teníamos Peregrinos v1.1.0.vpp. Para solucionar esto hicimos el [apartado de la wiki](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n#gesti%C3%B3n-de-versiones) que estandariza el nombre que poner a cada archivo por iteración.
+Al haber estado trabajando todos de forma solapada, hemos tenido algunos problemas con el nombre del versionado de los archivos, sobretodo de los .vpp. Esto es algo lógico, porque al hacer todas las iteraciones de una forma ágil y rápida, nombrábamos a nuestro archivo de formas distintas, y hacíamos el pull request sin darnos cuenta de que no estaba estandarizado nada más que la versión. Un ejemplo es por ejemplo en la iteración tres teníamos iteración3 v1.1.0.vpp, mientras que en la iteración 4 teníamos Peregrinos v1.1.0.vpp. Para solucionar esto hicimos el [apartado de la wiki](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n#gesti%C3%B3n-de-versiones) que estandariza el nombre que poner a cada archivo por iteración.
+
+Además, en la pestaña [Trazabilidad](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Trazabilidad) se ha definido una guía más sencilla para poder encontrar los archivos deseados, aunque puede pasar que el nombre no se corresponda con el escrito en la tabla (que es el valor que debería tener definido), el contenido si es el adecuado. 
 
 ## Aprendizaje respecto al correcto empaquetado de componentes
 
