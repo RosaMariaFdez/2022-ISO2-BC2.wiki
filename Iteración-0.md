@@ -13,9 +13,12 @@ Los pasos para abordar un problema con PUD son:
 ## Condiciones de trabajo
 * Solo contamos horas enteras
 * Se trabajan 8 horas al día
-* Se trabajan festivos, y fines de semana solo si fuera necesario por motivos de fechas
+* Se trabaja de Lunes a Viernes
 * Solo contamos días enteros
 * Si no se están solapando iteraciones, el día que termina una no se puede empezar otra
+
+**Actualización**. Debido a un fallo en la planificación, se ha cambiado los días de trabajo y por tanto, 
+* Se trabaja de Lunes a Viernes y los Sábados necesarios para ajustarnos a la fecha de entrega.
 
 
 # Requisitos Funcionales:
@@ -96,7 +99,7 @@ RF8. Promocionar negocios. Los dueños de Pilgrimfy podrán realizar promociones
 # Estimación de esfuerzos 
 Hemos realizado la siguiente estimación de tiempo. Se mostrarán varias tablas, una por cada aplicación y una para el servidor. Además, tendremos una tabla con el tiempo total agrupado por cada caso de uso, que será la que utilicemos para crear nuestra división de trabajo y el calendario.
 
-[Archivo Excel con la estimación](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/main/Iteraci%C3%B3n%200/Estimaciones%20y%20calendario_V.1.2.4.xlsx)
+[Archivo Excel con la estimación](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/main/Iteraci%C3%B3n%200/Estimaciones%20y%20calendario%20v.1.2.3.xlsx)
 
 
 ## Dueño Negocio
@@ -141,10 +144,29 @@ El coste por iteraciones es el siguiente:
 
 **Por tanto, el coste del proyecto es de: 16230$**
 
-El calendario de trabajo es el siguiente:
+El calendario de trabajo y su reparto en el tiempo es el siguiente:
+
+![1](https://user-images.githubusercontent.com/92224831/209115482-457aa08a-bdc7-42eb-8347-31dc371acbc0.jpg)
+
 
 ![image](https://user-images.githubusercontent.com/92224831/203613355-869d04f9-688e-4757-ac38-87236b3599ac.png)
 ![image](https://user-images.githubusercontent.com/92224831/203613428-96dbe393-ab28-417e-ba1f-6f408f394190.png)
+
+# Planificación actualizada
+Debido a la naturaleza cambiante del proyecto, aunque hemos intentado ajustarnos al plan inicial, este ha sufrido algunas desviaciones que se detallan a continuación
+
+[Archivo Excel con la nueva planificación](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/main/Estimaciones%20y%20calendario_V.1.4.0.xlsx)
+
+Quedando el calendario de la siguiente manera 
+
+![2](https://user-images.githubusercontent.com/92224831/209115807-00c619bd-5b89-409c-a903-88978f4fd2f1.jpg)
+
+![image](https://user-images.githubusercontent.com/92224831/209115939-cd752706-2be1-4a79-9675-8760c107d477.png)
+![image](https://user-images.githubusercontent.com/92224831/209115986-f6128798-3039-4ccd-9105-49d231038ad2.png)
+
+Debido a que el error estuvo en la planificación de la iteración 0 lo cual nos retrasó varios días y el cual no depende de los trabajadores que han implementado el programa, no se ha supuesto ningún coste adicional
+
+
 
 
 
