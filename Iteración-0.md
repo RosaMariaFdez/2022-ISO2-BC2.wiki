@@ -60,16 +60,16 @@ RF7. Consultar estadísticas. Los dueños de Pilgrimfy podrán consultar las est
 
 RF8. Promocionar negocios. Los dueños de Pilgrimfy podrán realizar promociones a los negocios que consideren, ya sea por buenas valoraciones, más visitados…Depende de: RF7. 
 
-| CdU | Requisitos | It | Prioridad | Nombre | [Versión](https://github.com/RosaMariaFdez/2022-ISO2-BC2/wiki/Control-de-Versiones) |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | RF.1 | It6 | 4 | Log in | |
-| 2 | RF.2 | It1 | 1 | Gestión de datos| |
-| 3 | RF.3 | It3 | 3 | Realizar ofertas | |
-| 4 | RF.4 | It2 | 2 | Gestionar rutas y sitios de interés | |
-| 5 | RF.5 | It4 | 3 | Valorar rutas y sitios de interés | |
-| 6 | RF.6 | It7 | 4 | Consultar descuentos | |
-| 7 | RF.7 | It5 | 3 | Consultar estadísticas | |
-| 8 | RF.8 | It8 | 4 | Promocionar negocios | |
+| CdU | Requisitos | It | Prioridad | Nombre |
+| :---: | :---: | :---: | :---: | :---: |
+| 1 | RF.1 | It6 | 4 | Log in |
+| 2 | RF.2 | It1 | 1 | Gestión de datos|
+| 3 | RF.3 | It3 | 3 | Realizar ofertas |
+| 4 | RF.4 | It2 | 2 | Gestionar rutas y sitios de interés |
+| 5 | RF.5 | It4 | 3 | Valorar rutas y sitios de interés |
+| 6 | RF.6 | It7 | 4 | Consultar descuentos |
+| 7 | RF.7 | It5 | 3 | Consultar estadísticas |
+| 8 | RF.8 | It8 | 4 | Promocionar negocios |
 
 # DIAGRAMAS
 
