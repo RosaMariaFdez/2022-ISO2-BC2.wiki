@@ -24,7 +24,7 @@ Hablo de esto en la autoevaluación porque para mi es lo que más valor saco de 
 
 Por otro lado, el contenido del laboratorio me ha gustado mucho ya que si llega la hora de trabajar como ingeniera software sabré un poco mejor a qué me enfrento y cómo funciona el trabajo, con lo cual me da un poco menos de miedo y me anima a querer darle una oportunidad.
 
-Finalmente, respecto a mi evaluación me llevo lo que he aprendido y les pido disculpas a mis amigos por no haber estado a la altura, por no haber hecho más y por poder hacer todo lo que me correspondía en esta última semana. Sé que podía y debería haber hecho más y no lo he hecho, por eso mi nota final me pondría un 6 y un "tengo que ser mejor".
+Finalmente, respecto a mi evaluación me llevo lo que he aprendido y les pido disculpas a mis amigos por no haber estado a la altura, por no haber hecho más y por no poder hacer todo lo que debía en esta última semana. Sé que debería haber hecho más y no lo he hecho, por eso mi nota final me pondría un 6 y un "tengo que ser mejor".
 
 ## Carlos
 
