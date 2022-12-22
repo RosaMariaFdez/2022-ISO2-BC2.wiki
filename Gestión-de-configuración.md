@@ -61,34 +61,27 @@ Cada archivo tendrá un nombre con el formato de la versión de la aplicación q
 
 Los valores X.Y.Z corresponderán con la versión documentada de las funcionalidades de la aplicación hasta el momento nombradas anteriormente.
 
-El diagrama de casos de Uso tendrá el formato: Artefactos_X.Y.Z.vpp
+El diagrama de casos de Uso inicial a modo de resumen tendrá el formato: [DiagramaCasosDeUso 1.1.X.vpp](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/main/Iteraci%C3%B3n%200/DiagramaCasosDeUso%20v.1.1.2.vpp)
+
 
 #### Archivo Excel
 
 Cada archivo Excel tendrá un nombre con el formato: "Estimaciones y calendario"_V.X.Y.Z.xlsx
 
-V.1.1.0  -> Realización de la estimación del tiempo
+[V.1.1.X](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/main/Iteraci%C3%B3n%200/Estimaciones%20y%20calendario%20v.1.2.3.xlsx)  -> Realización de la estimación del tiempo
 
-V.1.2.0  -> Realización de la división del trabajo y del calendario de trabajo 
+[V.1.2.X](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/main/Iteraci%C3%B3n%200/Estimaciones%20y%20calendario%20v.1.2.3.xlsx)  -> Realización de la división del trabajo y del calendario de trabajo 
 
 A partir de la versión V.1.3.0 actualizaremos con una tabla de imputaciones sobre el trabajo realizado.
 
-V.1.3.0 -> Actualización con las imputaciones de la iteración 1
+[V.1.3.X](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/main/Iteraci%C3%B3n%200/Estimaciones%20y%20calendario_V.1.3.0.xlsx) -> Actualización con las imputaciones de la iteración 1, 2
 
-V.1.4.0 -> Actualización con las imputaciones de la iteración 2
-
-V.1.5.0 -> Actualización con las imputaciones de la iteración 3, 4, 5
-
-V.1.6.0 -> Actualización con las imputaciones de la iteración 6, 7, 8
-
-#### Documentación
-
-Cada archivo de la documentación con respecto a la aplicación tendrá un nombre con el formato: Documentación "NombreAplicacion"_X.Y.Z.docx
-
-Los valores X.Y.Z corresponderán con la versión documentada de las funcionalidades de la aplicación hasta el momento nombradas anteriormente.
+[V.1.4.X](https://github.com/RosaMariaFdez/2022-ISO2-BC2/blob/main/Estimaciones%20y%20calendario_V.1.4.0.xlsx) -> Actualización con las imputaciones de la iteración 3, 4, 5, 6, 7, 8
 
 ## PROCESO DE ALMACENAMIENTO DE INCREMENTOS Y VERSIONADO
 Para el almacenamiento y el control de versiones de las aplicaciones utilizaremos un repositorio de github. Cuanto mayor sea el numero de la versión, más reciente será. Siempre que queramos incrementar la funcionalidad de un componente de la aplicación, deberemos utilizar la ultima versión almacenada en el repositorio.
+
+Además utilizaremos como repositorio de almacenamiento la herramienta Visual Paradigm Online que nos ofrece una cómoda forma de trabajar en el mismo archivo .vpp, conforme acabemos una iteración se trasladará su versión al repositorio en github.
 
 ## RAMIFICACIÓN
 Se crearán las siguientes ramas: 
