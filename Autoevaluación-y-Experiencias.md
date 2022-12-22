@@ -60,7 +60,7 @@ consciente que tienes que desarrollar algo que ha de ser mantenible o incluso re
 empiezas a ver los proyectos de una manera, que hasta ahora, ni nos imaginábamos.
 
 Como no mencionar GitHub, esa obra maestra que si supiéramos usar desde 1º de carrera nos hubiera ahorrado un montón de 
-dolores de cabeza. De ahora en adelante de ha convertido en una parte más de mi como estudiante y como (espero) futuro
+dolores de cabeza. De ahora en adelante se ha convertido en una parte más de mi como estudiante y como (espero) futuro
 ingeniero.
 
 Al principio fue difícil ya que usas herramientas nuevas y una forma de trabajar de la que habías oído hablar pero que nunca
